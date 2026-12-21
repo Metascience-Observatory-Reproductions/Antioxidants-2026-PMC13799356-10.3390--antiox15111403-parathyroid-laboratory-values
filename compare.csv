@@ -1,0 +1,1523 @@
+sheet,sheet_row,id,column,stream,draw,published,generated,diff
+Table S2 Controls,6,C01,Vitamin D3 (ng/ml),seed 42,0,37.4,37.36718202040516,3.28e-02
+Table S2 Controls,7,C02,Vitamin D3 (ng/ml),seed 42,1,47.2,47.16214320896857,3.79e-02
+Table S2 Controls,8,C03,Vitamin D3 (ng/ml),seed 42,2,43.4,43.44389701079389,-4.39e-02
+Table S2 Controls,9,C04,Vitamin D3 (ng/ml),seed 42,3,41.2,41.177194231349624,2.28e-02
+Table S2 Controls,10,C05,Vitamin D3 (ng/ml),seed 42,4,33.7,33.65231688752142,4.77e-02
+Table S2 Controls,11,C06,Vitamin D3 (ng/ml),seed 42,5,33.7,33.651906845715445,4.81e-02
+Table S2 Controls,12,C07,Vitamin D3 (ng/ml),seed 42,6,32,31.98742140685939,1.26e-02
+Table S2 Controls,13,C08,Vitamin D3 (ng/ml),seed 42,7,45.7,45.7249944781739,-2.50e-02
+Table S2 Controls,14,C09,Vitamin D3 (ng/ml),seed 42,8,41.2,41.21895519963455,-1.90e-02
+Table S2 Controls,15,C10,Vitamin D3 (ng/ml),seed 42,9,43,43.03723382253277,-3.72e-02
+Table S2 Controls,16,C11,Vitamin D3 (ng/ml),seed 42,10,31.3,31.349936403028643,-4.99e-02
+Table S2 Controls,17,C12,Vitamin D3 (ng/ml),seed 42,11,47.5,47.488467486753905,1.15e-02
+Table S2 Controls,18,C13,Vitamin D3 (ng/ml),seed 42,12,45.2,45.15152489360717,4.85e-02
+Table S2 Controls,19,C14,Vitamin D3 (ng/ml),seed 42,13,34.6,34.609764881530694,-9.76e-03
+Table S2 Controls,20,C15,Vitamin D3 (ng/ml),seed 42,14,34.1,34.09102444252071,8.98e-03
+Table S2 Controls,21,C16,Vitamin D3 (ng/ml),seed 42,15,34.1,34.117876667508376,-1.79e-02
+Table S2 Controls,22,C17,Vitamin D3 (ng/ml),seed 42,16,36.2,36.17211813031214,2.79e-02
+Table S2 Controls,23,C18,Vitamin D3 (ng/ml),seed 42,17,39.9,39.92085933774804,-2.09e-02
+Table S2 Controls,24,C19,Vitamin D3 (ng/ml),seed 42,18,38.3,38.34306531691597,-4.31e-02
+Table S2 Controls,25,C20,Vitamin D3 (ng/ml),seed 42,19,36,35.95089538336671,4.91e-02
+Table S2 Controls,26,C21,Vitamin D3 (ng/ml),seed 42,20,41.4,41.40149921028045,-1.50e-03
+Table S2 Controls,27,C22,Vitamin D3 (ng/ml),seed 42,21,33.4,33.37139563108471,2.86e-02
+Table S2 Controls,28,C23,Vitamin D3 (ng/ml),seed 42,22,36,35.96645902509871,3.35e-02
+Table S2 Controls,29,C24,Vitamin D3 (ng/ml),seed 42,23,37.2,37.22815133599276,-2.82e-02
+Table S2 Controls,30,C25,Vitamin D3 (ng/ml),seed 42,24,38.8,38.75318973168961,4.68e-02
+Table S2 Controls,31,C26,Vitamin D3 (ng/ml),seed 42,25,44.3,44.34799134368123,-4.80e-02
+Table S2 Controls,32,C27,Vitamin D3 (ng/ml),seed 42,26,34.4,34.39445429669212,5.55e-03
+Table S2 Controls,33,C28,Vitamin D3 (ng/ml),seed 42,27,39.7,39.7419854530314,-4.20e-02
+Table S2 Controls,34,C29,Vitamin D3 (ng/ml),seed 42,28,41.1,41.07104767065472,2.90e-02
+Table S2 Controls,35,C30,Vitamin D3 (ng/ml),seed 42,29,31.8,31.78965701623996,1.03e-02
+Table S2 Controls,36,C31,Vitamin D3 (ng/ml),seed 42,30,41.3,41.328262482324455,-2.83e-02
+Table S2 Controls,37,C32,Vitamin D3 (ng/ml),seed 42,31,33.9,33.898910102683956,1.09e-03
+Table S2 Controls,38,C33,Vitamin D3 (ng/ml),seed 42,32,32.1,32.10587708074975,-5.88e-03
+Table S2 Controls,39,C34,Vitamin D3 (ng/ml),seed 42,33,47.1,47.13105413330666,-3.11e-02
+Table S2 Controls,40,C35,Vitamin D3 (ng/ml),seed 42,34,47.4,47.415744562267506,-1.57e-02
+Table S2 Controls,41,C36,Vitamin D3 (ng/ml),seed 42,35,44.7,44.74275491797984,-4.28e-02
+Table S2 Controls,42,C37,Vitamin D3 (ng/ml),seed 42,36,36.2,36.1784340759473,2.16e-02
+Table S2 Controls,43,C38,Vitamin D3 (ng/ml),seed 42,37,32.7,32.660425938108524,3.96e-02
+Table S2 Controls,44,C39,Vitamin D3 (ng/ml),seed 42,38,42.6,42.63196145070667,-3.20e-02
+Table S2 Controls,45,C40,Vitamin D3 (ng/ml),seed 42,39,38.5,38.48259239357322,1.74e-02
+Table S2 Controls,46,C41,Vitamin D3 (ng/ml),seed 42,40,33.1,33.07464999236124,2.54e-02
+Table S2 Controls,47,C42,Vitamin D3 (ng/ml),seed 42,41,39.4,39.41800747189159,-1.80e-02
+Table S2 Controls,48,C43,Vitamin D3 (ng/ml),seed 42,42,31.6,31.584604858958713,1.54e-02
+Table S2 Controls,49,C44,Vitamin D3 (ng/ml),seed 42,43,46.5,46.458446835339295,4.16e-02
+Table S2 Controls,50,C45,Vitamin D3 (ng/ml),seed 42,44,35.4,35.399259687200285,7.40e-04
+Table S2 Controls,51,C46,Vitamin D3 (ng/ml),seed 42,45,42.3,42.26287883401769,3.71e-02
+Table S2 Controls,52,C47,Vitamin D3 (ng/ml),seed 42,46,36.3,36.299088293519986,9.12e-04
+Table S2 Controls,53,C48,Vitamin D3 (ng/ml),seed 42,47,39.8,39.84115636002278,-4.12e-02
+Table S2 Controls,54,C49,Vitamin D3 (ng/ml),seed 42,48,40.3,40.294074748835754,5.93e-03
+Table S2 Controls,55,C50,Vitamin D3 (ng/ml),seed 42,49,34.1,34.14252574393396,-4.25e-02
+Table S2 Controls,56,C51,Vitamin D3 (ng/ml),seed 42,50,47.5,47.482938671997495,1.71e-02
+Table S2 Controls,57,C52,Vitamin D3 (ng/ml),seed 42,51,44.2,44.17725799713895,2.27e-02
+Table S2 Controls,6,C01,PTH (pg/ml),seed 42,64,29.2,29.23738038749523,-3.74e-02
+Table S2 Controls,7,C02,PTH (pg/ml),seed 42,65,39.7,39.707843326329936,-7.84e-03
+Table S2 Controls,8,C03,PTH (pg/ml),seed 42,66,23.6,23.636968998990504,-3.70e-02
+Table S2 Controls,9,C04,PTH (pg/ml),seed 42,67,50.1,50.08787923016159,1.21e-02
+Table S2 Controls,10,C05,PTH (pg/ml),seed 42,68,21,20.982025747190832,1.80e-02
+Table S2 Controls,11,C06,PTH (pg/ml),seed 42,69,57.5,57.47547746402069,2.45e-02
+Table S2 Controls,12,C07,PTH (pg/ml),seed 42,70,48.9,48.889790771866295,1.02e-02
+Table S2 Controls,13,C08,PTH (pg/ml),seed 42,71,25.9,25.948627261366894,-4.86e-02
+Table S2 Controls,14,C09,PTH (pg/ml),seed 42,72,18.2,18.220884684944096,-2.09e-02
+Table S2 Controls,15,C10,PTH (pg/ml),seed 42,73,50.6,50.618457138193364,-1.85e-02
+Table S2 Controls,16,C11,PTH (pg/ml),seed 42,74,46.3,46.274293753904686,2.57e-02
+Table S2 Controls,17,C12,PTH (pg/ml),seed 42,75,47.2,47.160286721639494,3.97e-02
+Table S2 Controls,18,C13,PTH (pg/ml),seed 42,76,48.9,48.85081386743783,4.92e-02
+Table S2 Controls,19,C14,PTH (pg/ml),seed 42,77,21,20.961786069363615,3.82e-02
+Table S2 Controls,20,C15,PTH (pg/ml),seed 42,78,32.3,32.33862914177091,-3.86e-02
+Table S2 Controls,21,C16,PTH (pg/ml),seed 42,79,22.6,22.63476238100519,-3.48e-02
+Table S2 Controls,22,C17,PTH (pg/ml),seed 42,80,52.5,52.52413703502374,-2.41e-02
+Table S2 Controls,23,C18,PTH (pg/ml),seed 42,81,42.9,42.93192507310232,-3.19e-02
+Table S2 Controls,24,C19,PTH (pg/ml),seed 42,82,31.2,31.235920994105967,-3.59e-02
+Table S2 Controls,25,C20,PTH (pg/ml),seed 42,83,20.5,20.542334011440946,-4.23e-02
+Table S2 Controls,26,C21,PTH (pg/ml),seed 42,84,30.4,30.439292868626488,-3.93e-02
+Table S2 Controls,27,C22,PTH (pg/ml),seed 42,85,31,31.007332881069882,-7.33e-03
+Table S2 Controls,28,C23,PTH (pg/ml),seed 42,86,47.2,47.18424713352256,1.58e-02
+Table S2 Controls,29,C24,PTH (pg/ml),seed 42,87,43.5,43.502298854208526,-2.30e-03
+Table S2 Controls,30,C25,PTH (pg/ml),seed 42,88,53.5,53.48850970305306,1.15e-02
+Table S2 Controls,31,C26,PTH (pg/ml),seed 42,89,36.9,36.88859700647797,1.14e-02
+Table S2 Controls,32,C27,PTH (pg/ml),seed 42,90,22.8,22.78376983753207,1.62e-02
+Table S2 Controls,33,C28,PTH (pg/ml),seed 42,91,46.5,46.5297914889198,-2.98e-02
+Table S2 Controls,34,C29,PTH (pg/ml),seed 42,92,48.4,48.4314019446759,-3.14e-02
+Table S2 Controls,35,C30,PTH (pg/ml),seed 42,93,40.5,40.45108790277985,4.89e-02
+Table S2 Controls,36,C31,PTH (pg/ml),seed 42,94,48.8,48.83868719818244,-3.87e-02
+Table S2 Controls,37,C32,PTH (pg/ml),seed 42,95,37.8,37.75182385457563,4.82e-02
+Table S2 Controls,38,C33,PTH (pg/ml),seed 42,96,38.9,38.90931317527976,-9.31e-03
+Table S2 Controls,39,C34,PTH (pg/ml),seed 42,97,35.1,35.101640734341984,-1.64e-03
+Table S2 Controls,40,C35,PTH (pg/ml),seed 42,98,19,19.016765069763807,-1.68e-02
+Table S2 Controls,41,C36,PTH (pg/ml),seed 42,99,22.3,22.315657079732176,-1.57e-02
+Table S2 Controls,42,C37,PTH (pg/ml),seed 42,100,19.3,19.25716742746937,4.28e-02
+Table S2 Controls,43,C38,PTH (pg/ml),seed 42,101,43.5,43.45641645055122,4.36e-02
+Table S2 Controls,44,C39,PTH (pg/ml),seed 42,102,30.6,30.574239243053068,2.58e-02
+Table S2 Controls,45,C40,PTH (pg/ml),seed 42,103,38.3,38.34282764658811,-4.28e-02
+Table S2 Controls,46,C41,PTH (pg/ml),seed 42,104,54.3,54.30265895704372,-2.66e-03
+Table S2 Controls,47,C42,PTH (pg/ml),seed 42,105,28,27.971689165955,2.83e-02
+Table S2 Controls,48,C43,PTH (pg/ml),seed 42,106,34.4,34.41531692142519,-1.53e-02
+Table S2 Controls,49,C44,PTH (pg/ml),seed 42,107,48.2,48.22204554172195,-2.20e-02
+Table S2 Controls,50,C45,PTH (pg/ml),seed 42,108,27.2,27.1519266196649,4.81e-02
+Table S2 Controls,51,C46,PTH (pg/ml),seed 42,109,21.1,21.07919639315172,2.08e-02
+Table S2 Controls,52,C47,PTH (pg/ml),seed 42,110,29.6,29.590058116550722,9.94e-03
+Table S2 Controls,53,C48,PTH (pg/ml),seed 42,111,24.4,24.448851490160177,-4.89e-02
+Table S2 Controls,54,C49,PTH (pg/ml),seed 42,112,55.2,55.18790609370292,1.21e-02
+Table S2 Controls,6,C01,Total Ca (mmol/l),seed 42,125,2.33,2.3252166481329275,4.78e-03
+Table S2 Controls,7,C02,Total Ca (mmol/l),seed 42,126,2.46,2.458125020413648,1.87e-03
+Table S2 Controls,8,C03,Total Ca (mmol/l),seed 42,127,2.47,2.472648398307157,-2.65e-03
+Table S2 Controls,9,C04,Total Ca (mmol/l),seed 42,128,2.18,2.182363724380605,-2.36e-03
+Table S2 Controls,10,C05,Total Ca (mmol/l),seed 42,129,2.35,2.3536540828763726,-3.65e-03
+Table S2 Controls,11,C06,Total Ca (mmol/l),seed 42,130,2.32,2.321919741070585,-1.92e-03
+Table S2 Controls,12,C07,Total Ca (mmol/l),seed 42,131,2.26,2.2555166555600485,4.48e-03
+Table S2 Controls,13,C08,Total Ca (mmol/l),seed 42,132,2.22,2.220754224893452,-7.54e-04
+Table S2 Controls,14,C09,Total Ca (mmol/l),seed 42,133,2.29,2.2947891582772337,-4.79e-03
+Table S2 Controls,15,C10,Total Ca (mmol/l),seed 42,134,2.5,2.5005892993302568,-5.89e-04
+Table S2 Controls,16,C11,Total Ca (mmol/l),seed 42,135,2.29,2.289888996887057,1.11e-04
+Table S2 Controls,17,C12,Total Ca (mmol/l),seed 42,136,2.36,2.3563888113927445,3.61e-03
+Table S2 Controls,18,C13,Total Ca (mmol/l),seed 42,137,2.42,2.4190264460243607,9.74e-04
+Table S2 Controls,19,C14,Total Ca (mmol/l),seed 42,138,2.3,2.30363406480896,-3.63e-03
+Table S2 Controls,20,C15,Total Ca (mmol/l),seed 42,139,2.51,2.5104059081251267,-4.06e-04
+Table S2 Controls,21,C16,Total Ca (mmol/l),seed 42,140,2.51,2.507232080280318,2.77e-03
+Table S2 Controls,22,C17,Total Ca (mmol/l),seed 42,141,2.27,2.265605980580624,4.39e-03
+Table S2 Controls,23,C18,Total Ca (mmol/l),seed 42,142,2.35,2.349064492003411,9.36e-04
+Table S2 Controls,24,C19,Total Ca (mmol/l),seed 42,143,2.28,2.282298625337702,-2.30e-03
+Table S2 Controls,25,C20,Total Ca (mmol/l),seed 42,144,2.28,2.2768457680883394,3.15e-03
+Table S2 Controls,26,C21,Total Ca (mmol/l),seed 42,145,2.19,2.1925415621005415,-2.54e-03
+Table S2 Controls,27,C22,Total Ca (mmol/l),seed 42,146,2.39,2.387251873553165,2.75e-03
+Table S2 Controls,28,C23,Total Ca (mmol/l),seed 42,147,2.35,2.350910867897813,-9.11e-04
+Table S2 Controls,29,C24,Total Ca (mmol/l),seed 42,148,2.2,2.1975027754249967,2.50e-03
+Table S2 Controls,30,C25,Total Ca (mmol/l),seed 42,149,2.27,2.274739797840448,-4.74e-03
+Table S2 Controls,31,C26,Total Ca (mmol/l),seed 42,150,2.49,2.4888104012286623,1.19e-03
+Table S2 Controls,32,C27,Total Ca (mmol/l),seed 42,151,2.26,2.2614510428267707,-1.45e-03
+Table S2 Controls,33,C28,Total Ca (mmol/l),seed 42,152,2.23,2.229264256511016,7.36e-04
+Table S2 Controls,34,C29,Total Ca (mmol/l),seed 42,153,2.35,2.3464139384943716,3.59e-03
+Table S2 Controls,35,C30,Total Ca (mmol/l),seed 42,154,2.52,2.5151211543976046,4.88e-03
+Table S2 Controls,36,C31,Total Ca (mmol/l),seed 42,155,2.26,2.2622987923139104,-2.30e-03
+Table S2 Controls,37,C32,Total Ca (mmol/l),seed 42,156,2.41,2.4085260861179987,1.47e-03
+Table S2 Controls,38,C33,Total Ca (mmol/l),seed 42,157,2.44,2.4389506692117644,1.05e-03
+Table S2 Controls,39,C34,Total Ca (mmol/l),seed 42,158,2.26,2.260796764957416,-7.97e-04
+Table S2 Controls,40,C35,Total Ca (mmol/l),seed 42,159,2.43,2.4275935585280326,2.41e-03
+Table S2 Controls,41,C36,Total Ca (mmol/l),seed 42,160,2.31,2.3050462651245462,4.95e-03
+Table S2 Controls,42,C37,Total Ca (mmol/l),seed 42,161,2.39,2.394983982401817,-4.98e-03
+Table S2 Controls,43,C38,Total Ca (mmol/l),seed 42,162,2.4,2.3954001016587045,4.60e-03
+Table S2 Controls,44,C39,Total Ca (mmol/l),seed 42,163,2.36,2.362163392585418,-2.16e-03
+Table S2 Controls,45,C40,Total Ca (mmol/l),seed 42,164,2.21,2.210698521818499,-6.99e-04
+Table S2 Controls,46,C41,Total Ca (mmol/l),seed 42,165,2.46,2.464002848500341,-4.00e-03
+Table S2 Controls,47,C42,Total Ca (mmol/l),seed 42,166,2.29,2.2890652220903904,9.35e-04
+Table S2 Controls,48,C43,Total Ca (mmol/l),seed 42,167,2.24,2.2434162935359505,-3.42e-03
+Table S2 Controls,49,C44,Total Ca (mmol/l),seed 42,168,2.19,2.1938635481286197,-3.86e-03
+Table S2 Controls,50,C45,Total Ca (mmol/l),seed 42,169,2.38,2.3809036006840025,-9.04e-04
+Table S2 Controls,51,C46,Total Ca (mmol/l),seed 42,170,2.41,2.410371883026376,-3.72e-04
+Table S2 Controls,52,C47,Total Ca (mmol/l),seed 42,171,2.19,2.185639861835471,4.36e-03
+Table S2 Controls,53,C48,Total Ca (mmol/l),seed 42,172,2.35,2.3541116398217556,-4.11e-03
+Table S2 Controls,54,C49,Total Ca (mmol/l),seed 42,173,2.26,2.257008563567299,2.99e-03
+Table S2 Controls,6,C01,Ca²⁺ (mmol/l),seed 42,186,1.29,1.2907555520321945,-7.56e-04
+Table S2 Controls,7,C02,Ca²⁺ (mmol/l),seed 42,187,1.25,1.248832129855914,1.17e-03
+Table S2 Controls,8,C03,Ca²⁺ (mmol/l),seed 42,188,1.24,1.244744092536961,-4.74e-03
+Table S2 Controls,9,C04,Ca²⁺ (mmol/l),seed 42,189,1.2,1.1986963665440722,1.30e-03
+Table S2 Controls,10,C05,Ca²⁺ (mmol/l),seed 42,190,1.17,1.174896442848944,-4.90e-03
+Table S2 Controls,11,C06,Ca²⁺ (mmol/l),seed 42,191,1.3,1.3035545212725321,-3.55e-03
+Table S2 Controls,12,C07,Ca²⁺ (mmol/l),seed 42,192,1.3,1.304066889146133,-4.07e-03
+Table S2 Controls,13,C08,Ca²⁺ (mmol/l),seed 42,193,1.26,1.2612962331637227,-1.30e-03
+Table S2 Controls,14,C09,Ca²⁺ (mmol/l),seed 42,194,1.21,1.214244766567792,-4.24e-03
+Table S2 Controls,15,C10,Ca²⁺ (mmol/l),seed 42,195,1.22,1.2158735319380256,4.13e-03
+Table S2 Controls,16,C11,Ca²⁺ (mmol/l),seed 42,196,1.28,1.2761529086192382,3.85e-03
+Table S2 Controls,17,C12,Ca²⁺ (mmol/l),seed 42,197,1.3,1.3035376415924123,-3.54e-03
+Table S2 Controls,18,C13,Ca²⁺ (mmol/l),seed 42,198,1.3,1.3019338278824186,-1.93e-03
+Table S2 Controls,19,C14,Ca²⁺ (mmol/l),seed 42,199,1.28,1.2847800873372197,-4.78e-03
+Table S2 Controls,20,C15,Ca²⁺ (mmol/l),seed 42,200,1.26,1.262725063384686,-2.73e-03
+Table S2 Controls,21,C16,Ca²⁺ (mmol/l),seed 42,201,1.17,1.1734623943992077,-3.46e-03
+Table S2 Controls,22,C17,Ca²⁺ (mmol/l),seed 42,202,1.19,1.1858605942551381,4.14e-03
+Table S2 Controls,23,C18,Ca²⁺ (mmol/l),seed 42,203,1.3,1.3037686701643325,-3.77e-03
+Table S2 Controls,24,C19,Ca²⁺ (mmol/l),seed 42,204,1.26,1.2570286495455343,2.97e-03
+Table S2 Controls,25,C20,Ca²⁺ (mmol/l),seed 42,205,1.16,1.1614715282586607,-1.47e-03
+Table S2 Controls,26,C21,Ca²⁺ (mmol/l),seed 42,206,1.18,1.176235446858565,3.76e-03
+Table S2 Controls,27,C22,Ca²⁺ (mmol/l),seed 42,207,1.27,1.266160283057289,3.84e-03
+Table S2 Controls,28,C23,Ca²⁺ (mmol/l),seed 42,208,1.16,1.160809853415395,-8.10e-04
+Table S2 Controls,29,C24,Ca²⁺ (mmol/l),seed 42,209,1.19,1.1857292882267998,4.27e-03
+Table S2 Controls,30,C25,Ca²⁺ (mmol/l),seed 42,210,1.25,1.2477974062986537,2.20e-03
+Table S2 Controls,31,C26,Ca²⁺ (mmol/l),seed 42,211,1.27,1.2707032316308309,-7.03e-04
+Table S2 Controls,32,C27,Ca²⁺ (mmol/l),seed 42,212,1.26,1.264313801520416,-4.31e-03
+Table S2 Controls,33,C28,Ca²⁺ (mmol/l),seed 42,213,1.2,1.1958830895136894,4.12e-03
+Table S2 Controls,34,C29,Ca²⁺ (mmol/l),seed 42,214,1.27,1.2739486754156057,-3.95e-03
+Table S2 Controls,35,C30,Ca²⁺ (mmol/l),seed 42,215,1.2,1.197959853999488,2.04e-03
+Table S2 Controls,36,C31,Ca²⁺ (mmol/l),seed 42,216,1.21,1.2120639517054828,-2.06e-03
+Table S2 Controls,37,C32,Ca²⁺ (mmol/l),seed 42,217,1.28,1.2794386248188838,5.61e-04
+Table S2 Controls,38,C33,Ca²⁺ (mmol/l),seed 42,218,1.26,1.2639412638475542,-3.94e-03
+Table S2 Controls,39,C34,Ca²⁺ (mmol/l),seed 42,219,1.3,1.2958757456790684,4.12e-03
+Table S2 Controls,40,C35,Ca²⁺ (mmol/l),seed 42,220,1.27,1.265218062768055,4.78e-03
+Table S2 Controls,41,C36,Ca²⁺ (mmol/l),seed 42,221,1.25,1.2509293765336753,-9.29e-04
+Table S2 Controls,42,C37,Ca²⁺ (mmol/l),seed 42,222,1.17,1.1749879628524946,-4.99e-03
+Table S2 Controls,43,C38,Ca²⁺ (mmol/l),seed 42,223,1.22,1.2188345284895092,1.17e-03
+Table S2 Controls,44,C39,Ca²⁺ (mmol/l),seed 42,224,1.2,1.202432378829076,-2.43e-03
+Table S2 Controls,45,C40,Ca²⁺ (mmol/l),seed 42,225,1.2,1.1990383429406533,9.62e-04
+Table S2 Controls,46,C41,Ca²⁺ (mmol/l),seed 42,226,1.32,1.3156816887603913,4.32e-03
+Table S2 Controls,47,C42,Ca²⁺ (mmol/l),seed 42,227,1.22,1.2228956359466816,-2.90e-03
+Table S2 Controls,48,C43,Ca²⁺ (mmol/l),seed 42,228,1.3,1.302727448828338,-2.73e-03
+Table S2 Controls,49,C44,Ca²⁺ (mmol/l),seed 42,229,1.26,1.260982180159562,-9.82e-04
+Table S2 Controls,50,C45,Ca²⁺ (mmol/l),seed 42,230,1.29,1.2871698085666636,2.83e-03
+Table S2 Controls,51,C46,Ca²⁺ (mmol/l),seed 42,231,1.24,1.2404219348968306,-4.22e-04
+Table S2 Controls,52,C47,Ca²⁺ (mmol/l),seed 42,232,1.25,1.2523046215402174,-2.30e-03
+Table S2 Controls,53,C48,Ca²⁺ (mmol/l),seed 42,233,1.24,1.2388028310110182,1.20e-03
+Table S2 Controls,54,C49,Ca²⁺ (mmol/l),seed 42,234,1.19,1.191238878047687,-1.24e-03
+Table S2 Controls,6,C01,Phosphate (mmol/l),seed 42,247,1.38,1.3816601504740182,-1.66e-03
+Table S2 Controls,7,C02,Phosphate (mmol/l),seed 42,248,1.38,1.379990987399089,9.01e-06
+Table S2 Controls,8,C03,Phosphate (mmol/l),seed 42,249,1.32,1.3191552005070482,8.45e-04
+Table S2 Controls,9,C04,Phosphate (mmol/l),seed 42,250,1.01,1.011946890638272,-1.95e-03
+Table S2 Controls,10,C05,Phosphate (mmol/l),seed 42,251,1.06,1.061803750731059,-1.80e-03
+Table S2 Controls,11,C06,Phosphate (mmol/l),seed 42,252,1.32,1.3181251693342713,1.87e-03
+Table S2 Controls,12,C07,Phosphate (mmol/l),seed 42,253,1.02,1.0243071028359527,-4.31e-03
+Table S2 Controls,13,C08,Phosphate (mmol/l),seed 42,254,0.94,0.9432210106773509,-3.22e-03
+Table S2 Controls,14,C09,Phosphate (mmol/l),seed 42,255,1.16,1.1562406943520926,3.76e-03
+Table S2 Controls,15,C10,Phosphate (mmol/l),seed 42,256,1.36,1.3648851257884296,-4.89e-03
+Table S2 Controls,16,C11,Phosphate (mmol/l),seed 42,257,1.23,1.2328163881712353,-2.82e-03
+Table S2 Controls,17,C12,Phosphate (mmol/l),seed 42,258,1.16,1.1635336435491508,-3.53e-03
+Table S2 Controls,18,C13,Phosphate (mmol/l),seed 42,259,0.9,0.9034470715739227,-3.45e-03
+Table S2 Controls,19,C14,Phosphate (mmol/l),seed 42,260,1.19,1.1882539746845433,1.75e-03
+Table S2 Controls,20,C15,Phosphate (mmol/l),seed 42,261,1.39,1.3945296175573447,-4.53e-03
+Table S2 Controls,21,C16,Phosphate (mmol/l),seed 42,262,0.93,0.9270462083800882,2.95e-03
+Table S2 Controls,22,C17,Phosphate (mmol/l),seed 42,263,1.14,1.1350813088000553,4.92e-03
+Table S2 Controls,23,C18,Phosphate (mmol/l),seed 42,264,1.33,1.3325551895603756,-2.56e-03
+Table S2 Controls,24,C19,Phosphate (mmol/l),seed 42,265,1.26,1.2574227397648126,2.58e-03
+Table S2 Controls,25,C20,Phosphate (mmol/l),seed 42,266,1.23,1.2333586575473974,-3.36e-03
+Table S2 Controls,26,C21,Phosphate (mmol/l),seed 42,267,1.24,1.2363662461929101,3.63e-03
+Table S2 Controls,27,C22,Phosphate (mmol/l),seed 42,268,1.05,1.0477201331708654,2.28e-03
+Table S2 Controls,28,C23,Phosphate (mmol/l),seed 42,269,1.01,1.0114755143454714,-1.48e-03
+Table S2 Controls,29,C24,Phosphate (mmol/l),seed 42,270,1.3,1.2951486355131825,4.85e-03
+Table S2 Controls,30,C25,Phosphate (mmol/l),seed 42,271,1.3,1.2955623670735494,4.44e-03
+Table S2 Controls,31,C26,Phosphate (mmol/l),seed 42,272,1.33,1.326889775219057,3.11e-03
+Table S2 Controls,32,C27,Phosphate (mmol/l),seed 42,273,1.35,1.3522823039060592,-2.28e-03
+Table S2 Controls,33,C28,Phosphate (mmol/l),seed 42,274,1.13,1.1312383193735158,-1.24e-03
+Table S2 Controls,34,C29,Phosphate (mmol/l),seed 42,275,1.13,1.1258339620779598,4.17e-03
+Table S2 Controls,35,C30,Phosphate (mmol/l),seed 42,276,1.29,1.2890623484317263,9.38e-04
+Table S2 Controls,36,C31,Phosphate (mmol/l),seed 42,277,1.21,1.2074801619277709,2.52e-03
+Table S2 Controls,37,C32,Phosphate (mmol/l),seed 42,278,1.24,1.2360817824917367,3.92e-03
+Table S2 Controls,38,C33,Phosphate (mmol/l),seed 42,279,1.29,1.2876859681898556,2.31e-03
+Table S2 Controls,39,C34,Phosphate (mmol/l),seed 42,280,1.34,1.3395029379996615,4.97e-04
+Table S2 Controls,40,C35,Phosphate (mmol/l),seed 42,281,1.04,1.0358973362683446,4.10e-03
+Table S2 Controls,41,C36,Phosphate (mmol/l),seed 42,282,1.06,1.0565706239519692,3.43e-03
+Table S2 Controls,42,C37,Phosphate (mmol/l),seed 42,283,0.9,0.9016900669124779,-1.69e-03
+Table S2 Controls,43,C38,Phosphate (mmol/l),seed 42,284,1.17,1.1680540775478958,1.95e-03
+Table S2 Controls,44,C39,Phosphate (mmol/l),seed 42,285,0.87,0.8697682505882082,2.32e-04
+Table S2 Controls,45,C40,Phosphate (mmol/l),seed 42,286,1.11,1.1060789099728532,3.92e-03
+Table S2 Controls,46,C41,Phosphate (mmol/l),seed 42,287,1.15,1.148454549089167,1.55e-03
+Table S2 Controls,47,C42,Phosphate (mmol/l),seed 42,288,1.01,1.0075976886705564,2.40e-03
+Table S2 Controls,48,C43,Phosphate (mmol/l),seed 42,289,1.17,1.1749582933129559,-4.96e-03
+Table S2 Controls,49,C44,Phosphate (mmol/l),seed 42,290,0.87,0.8667751374664772,3.22e-03
+Table S2 Controls,50,C45,Phosphate (mmol/l),seed 42,291,0.87,0.8705415038120679,-5.42e-04
+Table S2 Controls,51,C46,Phosphate (mmol/l),seed 42,292,1.3,1.302430308362812,-2.43e-03
+Table S2 Controls,52,C47,Phosphate (mmol/l),seed 42,293,1.05,1.0481048527761945,1.90e-03
+Table S2 Controls,53,C48,Phosphate (mmol/l),seed 42,294,0.92,0.9198832819585366,1.17e-04
+Table S2 Controls,54,C49,Phosphate (mmol/l),seed 42,295,1.14,1.1372337930301424,2.77e-03
+Table S2 Controls,6,C01,Mg (mmol/l),seed 42,308,0.97,0.9708446867444889,-8.45e-04
+Table S2 Controls,7,C02,Mg (mmol/l),seed 42,309,0.84,0.8449997403028978,-5.00e-03
+Table S2 Controls,8,C03,Mg (mmol/l),seed 42,310,0.89,0.8853531409693527,4.65e-03
+Table S2 Controls,9,C04,Mg (mmol/l),seed 42,311,0.8,0.7988295315221439,1.17e-03
+Table S2 Controls,10,C05,Mg (mmol/l),seed 42,312,0.79,0.7860841784197098,3.92e-03
+Table S2 Controls,11,C06,Mg (mmol/l),seed 42,313,1.01,1.0110356195227022,-1.04e-03
+Table S2 Controls,12,C07,Mg (mmol/l),seed 42,314,0.98,0.9806352289229294,-6.35e-04
+Table S2 Controls,13,C08,Mg (mmol/l),seed 42,315,0.95,0.9470338094624875,2.97e-03
+Table S2 Controls,14,C09,Mg (mmol/l),seed 42,316,0.88,0.8781487066594248,1.85e-03
+Table S2 Controls,15,C10,Mg (mmol/l),seed 42,317,0.82,0.8215906368170031,-1.59e-03
+Table S2 Controls,16,C11,Mg (mmol/l),seed 42,318,0.82,0.8175448902410607,2.46e-03
+Table S2 Controls,17,C12,Mg (mmol/l),seed 42,319,0.84,0.840058295559503,-5.83e-05
+Table S2 Controls,18,C13,Mg (mmol/l),seed 42,320,0.91,0.911814399529469,-1.81e-03
+Table S2 Controls,19,C14,Mg (mmol/l),seed 42,321,0.95,0.951503021448015,-1.50e-03
+Table S2 Controls,20,C15,Mg (mmol/l),seed 42,322,0.94,0.9384473704122556,1.55e-03
+Table S2 Controls,21,C16,Mg (mmol/l),seed 42,323,0.85,0.8471841352670263,2.82e-03
+Table S2 Controls,22,C17,Mg (mmol/l),seed 42,324,1.01,1.0091676673591665,8.32e-04
+Table S2 Controls,23,C18,Mg (mmol/l),seed 42,325,0.96,0.9570952600069844,2.90e-03
+Table S2 Controls,24,C19,Mg (mmol/l),seed 42,326,0.91,0.9130449726027362,-3.04e-03
+Table S2 Controls,25,C20,Mg (mmol/l),seed 42,327,0.93,0.9268129790962445,3.19e-03
+Table S2 Controls,26,C21,Mg (mmol/l),seed 42,328,0.88,0.8807040149826696,-7.04e-04
+Table S2 Controls,27,C22,Mg (mmol/l),seed 42,329,0.84,0.8394554374802778,5.45e-04
+Table S2 Controls,28,C23,Mg (mmol/l),seed 42,330,0.87,0.8654334428763029,4.57e-03
+Table S2 Controls,29,C24,Mg (mmol/l),seed 42,331,0.96,0.9618830665114486,-1.88e-03
+Table S2 Controls,30,C25,Mg (mmol/l),seed 42,332,0.78,0.7834544372711414,-3.45e-03
+Table S2 Controls,31,C26,Mg (mmol/l),seed 42,333,0.81,0.80785743372166,2.14e-03
+Table S2 Controls,32,C27,Mg (mmol/l),seed 42,334,0.79,0.7910406340852207,-1.04e-03
+Table S2 Controls,33,C28,Mg (mmol/l),seed 42,335,0.79,0.7897749125565529,2.25e-04
+Table S2 Controls,34,C29,Mg (mmol/l),seed 42,336,0.99,0.9853105401626417,4.69e-03
+Table S2 Controls,35,C30,Mg (mmol/l),seed 42,337,0.95,0.9488778862512057,1.12e-03
+Table S2 Controls,36,C31,Mg (mmol/l),seed 42,338,0.89,0.8938017189809581,-3.80e-03
+Table S2 Controls,37,C32,Mg (mmol/l),seed 42,339,0.8,0.8034801985562404,-3.48e-03
+Table S2 Controls,38,C33,Mg (mmol/l),seed 42,340,0.9,0.8979878100280398,2.01e-03
+Table S2 Controls,39,C34,Mg (mmol/l),seed 42,341,0.89,0.8936332249873358,-3.63e-03
+Table S2 Controls,40,C35,Mg (mmol/l),seed 42,342,0.82,0.8215684487784036,-1.57e-03
+Table S2 Controls,41,C36,Mg (mmol/l),seed 42,343,0.88,0.8841243958171136,-4.12e-03
+Table S2 Controls,42,C37,Mg (mmol/l),seed 42,344,0.88,0.8756411362553697,4.36e-03
+Table S2 Controls,43,C38,Mg (mmol/l),seed 42,345,0.93,0.927804023532532,2.20e-03
+Table S2 Controls,44,C39,Mg (mmol/l),seed 42,346,0.93,0.9324224762082345,-2.42e-03
+Table S2 Controls,45,C40,Mg (mmol/l),seed 42,347,0.79,0.7908729623452907,-8.73e-04
+Table S2 Controls,46,C41,Mg (mmol/l),seed 42,348,0.87,0.8699070275103531,9.30e-05
+Table S2 Controls,47,C42,Mg (mmol/l),seed 42,349,0.93,0.9302063797714167,-2.06e-04
+Table S2 Controls,48,C43,Mg (mmol/l),seed 42,350,0.9,0.9007527020592211,-7.53e-04
+Table S2 Controls,49,C44,Mg (mmol/l),seed 42,351,0.99,0.9855575618851974,4.44e-03
+Table S2 Controls,50,C45,Mg (mmol/l),seed 42,352,0.94,0.9380864715885469,1.91e-03
+Table S2 Controls,51,C46,Mg (mmol/l),seed 42,353,0.82,0.8191042624995432,8.96e-04
+Table S2 Controls,52,C47,Mg (mmol/l),seed 42,354,0.8,0.7969364993761032,3.06e-03
+Table S2 Controls,53,C48,Mg (mmol/l),seed 42,355,0.93,0.9341806267695157,-4.18e-03
+Table S2 Controls,54,C49,Mg (mmol/l),seed 42,356,0.79,0.7863627145299893,3.64e-03
+Table S2 Controls,6,C01,K⁺ (mmol/l),seed 42,369,3.7,3.690169691137715,9.83e-03
+Table S2 Controls,7,C02,K⁺ (mmol/l),seed 42,370,3.7,3.7310114017906546,-3.10e-02
+Table S2 Controls,8,C03,K⁺ (mmol/l),seed 42,371,3.6,3.6236883733470147,-2.37e-02
+Table S2 Controls,9,C04,K⁺ (mmol/l),seed 42,372,3.7,3.722775848982707,-2.28e-02
+Table S2 Controls,10,C05,K⁺ (mmol/l),seed 42,373,4.5,4.487908805441264,1.21e-02
+Table S2 Controls,11,C06,K⁺ (mmol/l),seed 42,374,3.7,3.692545242998298,7.45e-03
+Table S2 Controls,12,C07,K⁺ (mmol/l),seed 42,375,4,4.01466831938189,-1.47e-02
+Table S2 Controls,13,C08,K⁺ (mmol/l),seed 42,376,4.7,4.698337904260291,1.66e-03
+Table S2 Controls,14,C09,K⁺ (mmol/l),seed 42,377,3.6,3.6302535164565737,-3.03e-02
+Table S2 Controls,15,C10,K⁺ (mmol/l),seed 42,378,4.7,4.658809027365617,4.12e-02
+Table S2 Controls,16,C11,K⁺ (mmol/l),seed 42,379,4,3.96641120720542,3.36e-02
+Table S2 Controls,17,C12,K⁺ (mmol/l),seed 42,380,3.8,3.753614275908153,4.64e-02
+Table S2 Controls,18,C13,K⁺ (mmol/l),seed 42,381,4.5,4.505758314973396,-5.76e-03
+Table S2 Controls,19,C14,K⁺ (mmol/l),seed 42,382,4.4,4.417625700813849,-1.76e-02
+Table S2 Controls,20,C15,K⁺ (mmol/l),seed 42,383,4.7,4.740713617585169,-4.07e-02
+Table S2 Controls,21,C16,K⁺ (mmol/l),seed 42,384,4.6,4.555592356945052,4.44e-02
+Table S2 Controls,22,C17,K⁺ (mmol/l),seed 42,385,4.6,4.644525209500303,-4.45e-02
+Table S2 Controls,23,C18,K⁺ (mmol/l),seed 42,386,4,3.9666449443426988,3.34e-02
+Table S2 Controls,24,C19,K⁺ (mmol/l),seed 42,387,3.8,3.83067140691364,-3.07e-02
+Table S2 Controls,25,C20,K⁺ (mmol/l),seed 42,388,4.6,4.575799177133116,2.42e-02
+Table S2 Controls,26,C21,K⁺ (mmol/l),seed 42,389,4.6,4.648885161047444,-4.89e-02
+Table S2 Controls,27,C22,K⁺ (mmol/l),seed 42,390,4.9,4.887656684600875,1.23e-02
+Table S2 Controls,28,C23,K⁺ (mmol/l),seed 42,391,4.1,4.1364029799848545,-3.64e-02
+Table S2 Controls,29,C24,K⁺ (mmol/l),seed 42,392,4.1,4.083623511530618,1.64e-02
+Table S2 Controls,30,C25,K⁺ (mmol/l),seed 42,393,4.6,4.609336848964596,-9.34e-03
+Table S2 Controls,31,C26,K⁺ (mmol/l),seed 42,394,4,4.043044602328924,-4.30e-02
+Table S2 Controls,32,C27,K⁺ (mmol/l),seed 42,395,4.8,4.809984523284634,-9.98e-03
+Table S2 Controls,33,C28,K⁺ (mmol/l),seed 42,396,4.7,4.715936577395915,-1.59e-02
+Table S2 Controls,34,C29,K⁺ (mmol/l),seed 42,397,4.2,4.157692235587524,4.23e-02
+Table S2 Controls,35,C30,K⁺ (mmol/l),seed 42,398,4.6,4.576132388128947,2.39e-02
+Table S2 Controls,36,C31,K⁺ (mmol/l),seed 42,399,4.6,4.580905736310087,1.91e-02
+Table S2 Controls,37,C32,K⁺ (mmol/l),seed 42,400,3.7,3.7340610294867123,-3.41e-02
+Table S2 Controls,38,C33,K⁺ (mmol/l),seed 42,401,4.8,4.773318778683437,2.67e-02
+Table S2 Controls,39,C34,K⁺ (mmol/l),seed 42,402,4.3,4.256828084182215,4.32e-02
+Table S2 Controls,40,C35,K⁺ (mmol/l),seed 42,403,4.7,4.674394705940064,2.56e-02
+Table S2 Controls,41,C36,K⁺ (mmol/l),seed 42,404,4,4.016064481339796,-1.61e-02
+Table S2 Controls,42,C37,K⁺ (mmol/l),seed 42,405,4.8,4.764180197045061,3.58e-02
+Table S2 Controls,43,C38,K⁺ (mmol/l),seed 42,406,4.1,4.105962182354412,-5.96e-03
+Table S2 Controls,44,C39,K⁺ (mmol/l),seed 42,407,3.6,3.614088946924388,-1.41e-02
+Table S2 Controls,45,C40,K⁺ (mmol/l),seed 42,408,4.8,4.776996569345043,2.30e-02
+Table S2 Controls,46,C41,K⁺ (mmol/l),seed 42,409,3.7,3.7186726798219736,-1.87e-02
+Table S2 Controls,47,C42,K⁺ (mmol/l),seed 42,410,4,4.015107728867539,-1.51e-02
+Table S2 Controls,48,C43,K⁺ (mmol/l),seed 42,411,4.8,4.835080557166046,-3.51e-02
+Table S2 Controls,49,C44,K⁺ (mmol/l),seed 42,412,4.8,4.835789291018823,-3.58e-02
+Table S2 Controls,50,C45,K⁺ (mmol/l),seed 42,413,4.3,4.345469254560272,-4.55e-02
+Table S2 Controls,51,C46,K⁺ (mmol/l),seed 42,414,4.4,4.421388375820739,-2.14e-02
+Table S2 Controls,52,C47,K⁺ (mmol/l),seed 42,415,4.2,4.182979178571816,1.70e-02
+Table S2 Controls,53,C48,K⁺ (mmol/l),seed 42,416,4,3.981174003207484,1.88e-02
+Table S2 Controls,54,C49,K⁺ (mmol/l),seed 42,417,4,4.027263908980891,-2.73e-02
+Table S2 Controls,6,C01,Na⁺ (mmol/l),seed 42,430,137,137.1439334564227,-1.44e-01
+Table S2 Controls,7,C02,Na⁺ (mmol/l),seed 42,431,142,142.09208505373977,-9.21e-02
+Table S2 Controls,8,C03,Na⁺ (mmol/l),seed 42,432,141,140.94574450653008,5.43e-02
+Table S2 Controls,9,C04,Na⁺ (mmol/l),seed 42,433,137,136.80898140898233,1.91e-01
+Table S2 Controls,10,C05,Na⁺ (mmol/l),seed 42,434,137,136.67285444892,3.27e-01
+Table S2 Controls,11,C06,Na⁺ (mmol/l),seed 42,435,142,141.60775305167297,3.92e-01
+Table S2 Controls,12,C07,Na⁺ (mmol/l),seed 42,436,137,136.58210405091356,4.18e-01
+Table S2 Controls,13,C08,Na⁺ (mmol/l),seed 42,437,143,142.57488047432284,4.25e-01
+Table S2 Controls,14,C09,Na⁺ (mmol/l),seed 42,438,142,141.64993781725198,3.50e-01
+Table S2 Controls,15,C10,Na⁺ (mmol/l),seed 42,439,137,136.6507902451352,3.49e-01
+Table S2 Controls,16,C11,Na⁺ (mmol/l),seed 42,440,137,136.67870171268154,3.21e-01
+Table S2 Controls,17,C12,Na⁺ (mmol/l),seed 42,441,144,143.8931166280094,1.07e-01
+Table S2 Controls,18,C13,Na⁺ (mmol/l),seed 42,442,139,138.99416636604897,5.83e-03
+Table S2 Controls,19,C14,Na⁺ (mmol/l),seed 42,443,139,138.96513717653514,3.49e-02
+Table S2 Controls,20,C15,Na⁺ (mmol/l),seed 42,444,143,142.50239653806003,4.98e-01
+Table S2 Controls,21,C16,Na⁺ (mmol/l),seed 42,445,144,143.57798861907088,4.22e-01
+Table S2 Controls,22,C17,Na⁺ (mmol/l),seed 42,446,144,143.88800851058298,1.12e-01
+Table S2 Controls,23,C18,Na⁺ (mmol/l),seed 42,447,142,142.02702548207154,-2.70e-02
+Table S2 Controls,24,C19,Na⁺ (mmol/l),seed 42,448,139,139.01007668424734,-1.01e-02
+Table S2 Controls,25,C20,Na⁺ (mmol/l),seed 42,449,137,136.66800573358935,3.32e-01
+Table S2 Controls,26,C21,Na⁺ (mmol/l),seed 42,450,142,142.21717532741948,-2.17e-01
+Table S2 Controls,27,C22,Na⁺ (mmol/l),seed 42,451,140,140.46723399788644,-4.67e-01
+Table S2 Controls,28,C23,Na⁺ (mmol/l),seed 42,452,139,139.3937760739758,-3.94e-01
+Table S2 Controls,29,C24,Na⁺ (mmol/l),seed 42,453,143,143.2508350807579,-2.51e-01
+Table S2 Controls,30,C25,Na⁺ (mmol/l),seed 42,454,137,136.88957985844922,1.10e-01
+Table S2 Controls,31,C26,Na⁺ (mmol/l),seed 42,455,140,139.94100083432687,5.90e-02
+Table S2 Controls,32,C27,Na⁺ (mmol/l),seed 42,456,136,136.09082915813934,-9.08e-02
+Table S2 Controls,33,C28,Na⁺ (mmol/l),seed 42,457,140,139.74928513595302,2.51e-01
+Table S2 Controls,34,C29,Na⁺ (mmol/l),seed 42,458,136,136.4504262054547,-4.50e-01
+Table S2 Controls,35,C30,Na⁺ (mmol/l),seed 42,459,137,136.95054333014457,4.95e-02
+Table S2 Controls,36,C31,Na⁺ (mmol/l),seed 42,460,137,136.94020997421683,5.98e-02
+Table S2 Controls,37,C32,Na⁺ (mmol/l),seed 42,461,141,141.1936824169285,-1.94e-01
+Table S2 Controls,38,C33,Na⁺ (mmol/l),seed 42,462,142,141.96835903412338,3.16e-02
+Table S2 Controls,39,C34,Na⁺ (mmol/l),seed 42,463,141,140.66695012077727,3.33e-01
+Table S2 Controls,40,C35,Na⁺ (mmol/l),seed 42,464,144,143.69738038779633,3.03e-01
+Table S2 Controls,41,C36,Na⁺ (mmol/l),seed 42,465,139,138.99896463618964,1.04e-03
+Table S2 Controls,42,C37,Na⁺ (mmol/l),seed 42,466,138,138.2856966902549,-2.86e-01
+Table S2 Controls,43,C38,Na⁺ (mmol/l),seed 42,467,143,142.94879302551567,5.12e-02
+Table S2 Controls,44,C39,Na⁺ (mmol/l),seed 42,468,138,137.78876670815563,2.11e-01
+Table S2 Controls,45,C40,Na⁺ (mmol/l),seed 42,469,144,143.7057803155249,2.94e-01
+Table S2 Controls,46,C41,Na⁺ (mmol/l),seed 42,470,136,136.09723579751852,-9.72e-02
+Table S2 Controls,47,C42,Na⁺ (mmol/l),seed 42,471,144,143.7590306136611,2.41e-01
+Table S2 Controls,48,C43,Na⁺ (mmol/l),seed 42,472,136,136.3452792956046,-3.45e-01
+Table S2 Controls,49,C44,Na⁺ (mmol/l),seed 42,473,143,143.12914490958457,-1.29e-01
+Table S2 Controls,50,C45,Na⁺ (mmol/l),seed 42,474,140,140.2216088726904,-2.22e-01
+Table S2 Controls,51,C46,Na⁺ (mmol/l),seed 42,475,144,143.9437183689544,5.63e-02
+Table S2 Controls,52,C47,Na⁺ (mmol/l),seed 42,476,137,136.5903725178832,4.10e-01
+Table S2 Controls,53,C48,Na⁺ (mmol/l),seed 42,477,140,140.43083427521057,-4.31e-01
+Table S2 Controls,54,C49,Na⁺ (mmol/l),seed 42,478,144,143.7544202849528,2.46e-01
+Table S2 Controls,55,C50,Na⁺ (mmol/l),seed 42,479,140,140.1847827533612,-1.85e-01
+Table S2 Controls,6,C01,WBC (×10³/µl),seed 42,491,7.49,7.486702768348145,3.30e-03
+Table S2 Controls,7,C02,WBC (×10³/µl),seed 42,492,5.67,5.6701202698000035,-1.20e-04
+Table S2 Controls,8,C03,WBC (×10³/µl),seed 42,493,5.2,5.197042146535935,2.96e-03
+Table S2 Controls,9,C04,WBC (×10³/µl),seed 42,494,6.66,6.657601546181906,2.40e-03
+Table S2 Controls,10,C05,WBC (×10³/µl),seed 42,495,6.07,6.072766808538081,-2.77e-03
+Table S2 Controls,11,C06,WBC (×10³/µl),seed 42,496,7.29,7.293377392809623,-3.38e-03
+Table S2 Controls,12,C07,WBC (×10³/µl),seed 42,497,4.61,4.61199357591442,-1.99e-03
+Table S2 Controls,13,C08,WBC (×10³/µl),seed 42,498,9.36,9.364292480630683,-4.29e-03
+Table S2 Controls,14,C09,WBC (×10³/µl),seed 42,499,9.43,9.426916945741894,3.08e-03
+Table S2 Controls,15,C10,WBC (×10³/µl),seed 42,500,7.9,7.900257084304649,-2.57e-04
+Table S2 Controls,16,C11,WBC (×10³/µl),seed 42,501,7.04,7.041310741623838,-1.31e-03
+Table S2 Controls,17,C12,WBC (×10³/µl),seed 42,502,5.84,5.840496366317537,-4.96e-04
+Table S2 Controls,18,C13,WBC (×10³/µl),seed 42,503,8.51,8.51311360444683,-3.11e-03
+Table S2 Controls,19,C14,WBC (×10³/µl),seed 42,504,7.83,7.82907521453556,9.25e-04
+Table S2 Controls,20,C15,WBC (×10³/µl),seed 42,505,5.06,5.0618697785279245,-1.87e-03
+Table S2 Controls,21,C16,WBC (×10³/µl),seed 42,506,9.03,9.027914077817364,2.09e-03
+Table S2 Controls,22,C17,WBC (×10³/µl),seed 42,507,8.56,8.559447387492796,5.53e-04
+Table S2 Controls,23,C18,WBC (×10³/µl),seed 42,508,9.23,9.233939540447198,-3.94e-03
+Table S2 Controls,24,C19,WBC (×10³/µl),seed 42,509,8.05,8.046313394458307,3.69e-03
+Table S2 Controls,25,C20,WBC (×10³/µl),seed 42,510,7.45,7.451100538459686,-1.10e-03
+Table S2 Controls,26,C21,WBC (×10³/µl),seed 42,511,6.42,6.41668809234028,3.31e-03
+Table S2 Controls,27,C22,WBC (×10³/µl),seed 42,512,9.14,9.14346096177627,-3.46e-03
+Table S2 Controls,28,C23,WBC (×10³/µl),seed 42,513,8.79,8.790138614352164,-1.39e-04
+Table S2 Controls,29,C24,WBC (×10³/µl),seed 42,514,4.44,4.439658951562804,3.41e-04
+Table S2 Controls,30,C25,WBC (×10³/µl),seed 42,515,4.34,4.339744964835436,2.55e-04
+Table S2 Controls,31,C26,WBC (×10³/µl),seed 42,516,6.2,6.195255844453663,4.74e-03
+Table S2 Controls,32,C27,WBC (×10³/µl),seed 42,517,8.5,8.495932653143715,4.07e-03
+Table S2 Controls,33,C28,WBC (×10³/µl),seed 42,518,9.43,9.432563485369204,-2.56e-03
+Table S2 Controls,34,C29,WBC (×10³/µl),seed 42,519,5,4.997209522848699,2.79e-03
+Table S2 Controls,35,C30,WBC (×10³/µl),seed 42,520,7.35,7.348892791366316,1.11e-03
+Table S2 Controls,36,C31,WBC (×10³/µl),seed 42,521,6.22,6.218721540144414,1.28e-03
+Table S2 Controls,37,C32,WBC (×10³/µl),seed 42,522,9.34,9.340546308417398,-5.46e-04
+Table S2 Controls,38,C33,WBC (×10³/µl),seed 42,523,8.66,8.663230292619257,-3.23e-03
+Table S2 Controls,39,C34,WBC (×10³/µl),seed 42,524,8.64,8.64314213496903,-3.14e-03
+Table S2 Controls,40,C35,WBC (×10³/µl),seed 42,525,6.68,6.684073746913342,-4.07e-03
+Table S2 Controls,41,C36,WBC (×10³/µl),seed 42,526,6.4,6.398543362389626,1.46e-03
+Table S2 Controls,42,C37,WBC (×10³/µl),seed 42,527,5.65,5.649057481232743,9.43e-04
+Table S2 Controls,43,C38,WBC (×10³/µl),seed 42,528,4.5,4.498790132249914,1.21e-03
+Table S2 Controls,44,C39,WBC (×10³/µl),seed 42,529,8.78,8.783028594151782,-3.03e-03
+Table S2 Controls,45,C40,WBC (×10³/µl),seed 42,530,8.51,8.50837534838941,1.62e-03
+Table S2 Controls,46,C41,WBC (×10³/µl),seed 42,531,9.5,9.498503668416493,1.50e-03
+Table S2 Controls,47,C42,WBC (×10³/µl),seed 42,532,9.48,9.482175236491699,-2.18e-03
+Table S2 Controls,48,C43,WBC (×10³/µl),seed 42,533,7.14,7.143788039693925,-3.79e-03
+Table S2 Controls,49,C44,WBC (×10³/µl),seed 42,534,8.28,8.275633300456706,4.37e-03
+Table S2 Controls,50,C45,WBC (×10³/µl),seed 42,535,9.21,9.207258368376868,2.74e-03
+Table S2 Controls,51,C46,WBC (×10³/µl),seed 42,536,8.7,8.70313117059028,-3.13e-03
+Table S2 Controls,52,C47,WBC (×10³/µl),seed 42,537,5.51,5.510944939238948,-9.45e-04
+Table S2 Controls,53,C48,WBC (×10³/µl),seed 42,538,6.59,6.587883917143495,2.12e-03
+Table S2 Controls,54,C49,WBC (×10³/µl),seed 42,539,4.88,4.884544900302924,-4.54e-03
+Table S2 Controls,6,C01,RBC (×10⁶/µl),seed 42,552,4.76,4.762288206529382,-2.29e-03
+Table S2 Controls,7,C02,RBC (×10⁶/µl),seed 42,553,4.77,4.773125565842463,-3.13e-03
+Table S2 Controls,8,C03,RBC (×10⁶/µl),seed 42,554,5.15,5.151984323190014,-1.98e-03
+Table S2 Controls,9,C04,RBC (×10⁶/µl),seed 42,555,4.58,4.584179439454876,-4.18e-03
+Table S2 Controls,10,C05,RBC (×10⁶/µl),seed 42,556,4.26,4.260818274140768,-8.18e-04
+Table S2 Controls,11,C06,RBC (×10⁶/µl),seed 42,557,4.13,4.134539211576007,-4.54e-03
+Table S2 Controls,12,C07,RBC (×10⁶/µl),seed 42,558,5.01,5.006164706808343,3.84e-03
+Table S2 Controls,13,C08,RBC (×10⁶/µl),seed 42,559,4.84,4.844371461624157,-4.37e-03
+Table S2 Controls,14,C09,RBC (×10⁶/µl),seed 42,560,4.94,4.944895721719067,-4.90e-03
+Table S2 Controls,15,C10,RBC (×10⁶/µl),seed 42,561,4.36,4.355556993810692,4.44e-03
+Table S2 Controls,16,C11,RBC (×10⁶/µl),seed 42,562,4.26,4.263645770704123,-3.65e-03
+Table S2 Controls,17,C12,RBC (×10⁶/µl),seed 42,563,4.12,4.117453598801458,2.55e-03
+Table S2 Controls,18,C13,RBC (×10⁶/µl),seed 42,564,4.52,4.520705070567916,-7.05e-04
+Table S2 Controls,19,C14,RBC (×10⁶/µl),seed 42,565,4.81,4.807901224225559,2.10e-03
+Table S2 Controls,20,C15,RBC (×10⁶/µl),seed 42,566,4.57,4.570692854119678,-6.93e-04
+Table S2 Controls,21,C16,RBC (×10⁶/µl),seed 42,567,4.62,4.624969906428475,-4.97e-03
+Table S2 Controls,22,C17,RBC (×10⁶/µl),seed 42,568,5.18,5.184990433392498,-4.99e-03
+Table S2 Controls,23,C18,RBC (×10⁶/µl),seed 42,569,4.52,4.51790656042796,2.09e-03
+Table S2 Controls,24,C19,RBC (×10⁶/µl),seed 42,570,4.72,4.716787386991773,3.21e-03
+Table S2 Controls,25,C20,RBC (×10⁶/µl),seed 42,571,5.04,5.040383615289372,-3.84e-04
+Table S2 Controls,26,C21,RBC (×10⁶/µl),seed 42,572,4.58,4.575851338785524,4.15e-03
+Table S2 Controls,27,C22,RBC (×10⁶/µl),seed 42,573,4.85,4.846504040273448,3.50e-03
+Table S2 Controls,28,C23,RBC (×10⁶/µl),seed 42,574,5.13,5.134836450496094,-4.84e-03
+Table S2 Controls,29,C24,RBC (×10⁶/µl),seed 42,575,5.24,5.23942474838917,5.75e-04
+Table S2 Controls,30,C25,RBC (×10⁶/µl),seed 42,576,4.28,4.276488177114845,3.51e-03
+Table S2 Controls,31,C26,RBC (×10⁶/µl),seed 42,577,5.21,5.211905150193793,-1.91e-03
+Table S2 Controls,32,C27,RBC (×10⁶/µl),seed 42,578,4.69,4.690539551695445,-5.40e-04
+Table S2 Controls,33,C28,RBC (×10⁶/µl),seed 42,579,4.41,4.4098932659587495,1.07e-04
+Table S2 Controls,34,C29,RBC (×10⁶/µl),seed 42,580,4.65,4.650962907485913,-9.63e-04
+Table S2 Controls,35,C30,RBC (×10⁶/µl),seed 42,581,5.28,5.276039090342572,3.96e-03
+Table S2 Controls,36,C31,RBC (×10⁶/µl),seed 42,582,4.69,4.691141712791443,-1.14e-03
+Table S2 Controls,37,C32,RBC (×10⁶/µl),seed 42,583,4.49,4.49450193234501,-4.50e-03
+Table S2 Controls,38,C33,RBC (×10⁶/µl),seed 42,584,4.86,4.860081025180071,-8.10e-05
+Table S2 Controls,39,C34,RBC (×10⁶/µl),seed 42,585,4.39,4.388174742533831,1.83e-03
+Table S2 Controls,40,C35,RBC (×10⁶/µl),seed 42,586,4.19,4.191035993730396,-1.04e-03
+Table S2 Controls,41,C36,RBC (×10⁶/µl),seed 42,587,4.25,4.254655666292779,-4.66e-03
+Table S2 Controls,42,C37,RBC (×10⁶/µl),seed 42,588,4.25,4.253655006749327,-3.66e-03
+Table S2 Controls,43,C38,RBC (×10⁶/µl),seed 42,589,4.28,4.282283232214753,-2.28e-03
+Table S2 Controls,44,C39,RBC (×10⁶/µl),seed 42,590,4.27,4.266592607179292,3.41e-03
+Table S2 Controls,45,C40,RBC (×10⁶/µl),seed 42,591,4.87,4.869049693763857,9.50e-04
+Table S2 Controls,46,C41,RBC (×10⁶/µl),seed 42,592,4.32,4.3182561012789735,1.74e-03
+Table S2 Controls,47,C42,RBC (×10⁶/µl),seed 42,593,4.51,4.514800739988636,-4.80e-03
+Table S2 Controls,48,C43,RBC (×10⁶/µl),seed 42,594,5.18,5.1761460918872135,3.85e-03
+Table S2 Controls,49,C44,RBC (×10⁶/µl),seed 42,595,4.67,4.668753968315446,1.25e-03
+Table S2 Controls,50,C45,RBC (×10⁶/µl),seed 42,596,4.9,4.9010692862252325,-1.07e-03
+Table S2 Controls,51,C46,RBC (×10⁶/µl),seed 42,597,4.31,4.306783845441956,3.22e-03
+Table S2 Controls,52,C47,RBC (×10⁶/µl),seed 42,598,4.33,4.330746822570404,-7.47e-04
+Table S2 Controls,53,C48,RBC (×10⁶/µl),seed 42,599,4.15,4.149042339519775,9.58e-04
+Table S2 Controls,54,C49,RBC (×10⁶/µl),seed 42,600,4.3,4.302722075686597,-2.72e-03
+Table S2 Controls,6,C01,HGB (g/dl),seed 42,613,12.5,12.494332515015937,5.67e-03
+Table S2 Controls,7,C02,HGB (g/dl),seed 42,614,15.3,15.344883046784398,-4.49e-02
+Table S2 Controls,8,C03,HGB (g/dl),seed 42,615,15.5,15.515140641914527,-1.51e-02
+Table S2 Controls,9,C04,HGB (g/dl),seed 42,616,12.4,12.41988065547751,-1.99e-02
+Table S2 Controls,10,C05,HGB (g/dl),seed 42,617,13.2,13.196759533329933,3.24e-03
+Table S2 Controls,11,C06,HGB (g/dl),seed 42,618,15.1,15.10232460725502,-2.32e-03
+Table S2 Controls,12,C07,HGB (g/dl),seed 42,619,14.9,14.89373488538117,6.27e-03
+Table S2 Controls,13,C08,HGB (g/dl),seed 42,620,12.9,12.864275669682957,3.57e-02
+Table S2 Controls,14,C09,HGB (g/dl),seed 42,621,13,12.953657564012156,4.63e-02
+Table S2 Controls,15,C10,HGB (g/dl),seed 42,622,13.5,13.533699570048974,-3.37e-02
+Table S2 Controls,16,C11,HGB (g/dl),seed 42,623,13.9,13.944282746687676,-4.43e-02
+Table S2 Controls,17,C12,HGB (g/dl),seed 42,624,14.4,14.425717177509064,-2.57e-02
+Table S2 Controls,18,C13,HGB (g/dl),seed 42,625,13.5,13.52808910245118,-2.81e-02
+Table S2 Controls,19,C14,HGB (g/dl),seed 42,626,13.9,13.865124978079331,3.49e-02
+Table S2 Controls,20,C15,HGB (g/dl),seed 42,627,14.9,14.890895377281524,9.10e-03
+Table S2 Controls,21,C16,HGB (g/dl),seed 42,628,12.3,12.332059530406152,-3.21e-02
+Table S2 Controls,22,C17,HGB (g/dl),seed 42,629,13.1,13.108772999638473,-8.77e-03
+Table S2 Controls,23,C18,HGB (g/dl),seed 42,630,14.8,14.768058509184389,3.19e-02
+Table S2 Controls,24,C19,HGB (g/dl),seed 42,631,15.4,15.422744615673917,-2.27e-02
+Table S2 Controls,25,C20,HGB (g/dl),seed 42,632,14,14.042038791616397,-4.20e-02
+Table S2 Controls,26,C21,HGB (g/dl),seed 42,633,14.1,14.115608546955135,-1.56e-02
+Table S2 Controls,27,C22,HGB (g/dl),seed 42,634,12.6,12.585819240823193,1.42e-02
+Table S2 Controls,28,C23,HGB (g/dl),seed 42,635,13.8,13.810684520564436,-1.07e-02
+Table S2 Controls,29,C24,HGB (g/dl),seed 42,636,14.1,14.117422159238082,-1.74e-02
+Table S2 Controls,30,C25,HGB (g/dl),seed 42,637,13.1,13.072893813085026,2.71e-02
+Table S2 Controls,31,C26,HGB (g/dl),seed 42,638,13.2,13.16927563141777,3.07e-02
+Table S2 Controls,32,C27,HGB (g/dl),seed 42,639,13.6,13.558222987176642,4.18e-02
+Table S2 Controls,33,C28,HGB (g/dl),seed 42,640,12.3,12.272256311999815,2.77e-02
+Table S2 Controls,34,C29,HGB (g/dl),seed 42,641,13.4,13.359484996099441,4.05e-02
+Table S2 Controls,35,C30,HGB (g/dl),seed 42,642,13,12.96121282518756,3.88e-02
+Table S2 Controls,36,C31,HGB (g/dl),seed 42,643,13.4,13.378990467840492,2.10e-02
+Table S2 Controls,37,C32,HGB (g/dl),seed 42,644,12.6,12.631143674549303,-3.11e-02
+Table S2 Controls,38,C33,HGB (g/dl),seed 42,645,15.4,15.405898210663622,-5.90e-03
+Table S2 Controls,39,C34,HGB (g/dl),seed 42,646,14.3,14.336932832794574,-3.69e-02
+Table S2 Controls,40,C35,HGB (g/dl),seed 42,647,14.6,14.644768348920163,-4.48e-02
+Table S2 Controls,41,C36,HGB (g/dl),seed 42,648,15,15.041016458986418,-4.10e-02
+Table S2 Controls,42,C37,HGB (g/dl),seed 42,649,14,13.994391916144606,5.61e-03
+Table S2 Controls,43,C38,HGB (g/dl),seed 42,650,12.5,12.512913037114725,-1.29e-02
+Table S2 Controls,44,C39,HGB (g/dl),seed 42,651,14.1,14.13358355054677,-3.36e-02
+Table S2 Controls,45,C40,HGB (g/dl),seed 42,652,14.3,14.312628024875163,-1.26e-02
+Table S2 Controls,46,C41,HGB (g/dl),seed 42,653,14.9,14.883582107063587,1.64e-02
+Table S2 Controls,47,C42,HGB (g/dl),seed 42,654,13.8,13.753974366426846,4.60e-02
+Table S2 Controls,48,C43,HGB (g/dl),seed 42,655,12.7,12.659289090064028,4.07e-02
+Table S2 Controls,49,C44,HGB (g/dl),seed 42,656,13.2,13.221593260875407,-2.16e-02
+Table S2 Controls,50,C45,HGB (g/dl),seed 42,657,13.5,13.507096267035086,-7.10e-03
+Table S2 Controls,51,C46,HGB (g/dl),seed 42,658,14.5,14.525302068793764,-2.53e-02
+Table S2 Controls,52,C47,HGB (g/dl),seed 42,659,14.3,14.254801896808083,4.52e-02
+Table S2 Controls,53,C48,HGB (g/dl),seed 42,660,13.5,13.481948213232245,1.81e-02
+Table S2 Controls,54,C49,HGB (g/dl),seed 42,661,15.8,15.751454895654726,4.85e-02
+Table S2 Controls,6,C01,HCT (%),seed 42,674,40.9,40.898769856401785,1.23e-03
+Table S2 Controls,7,C02,HCT (%),seed 42,675,46.3,46.33259686063176,-3.26e-02
+Table S2 Controls,8,C03,HCT (%),seed 42,676,38.1,38.0643695705965,3.56e-02
+Table S2 Controls,9,C04,HCT (%),seed 42,677,40.8,40.779628190934545,2.04e-02
+Table S2 Controls,10,C05,HCT (%),seed 42,678,46.2,46.20996911611601,-9.97e-03
+Table S2 Controls,11,C06,HCT (%),seed 42,679,45.2,45.222317695992814,-2.23e-02
+Table S2 Controls,12,C07,HCT (%),seed 42,680,44.8,44.76218467401816,3.78e-02
+Table S2 Controls,13,C08,HCT (%),seed 42,681,39.5,39.45007685692693,4.99e-02
+Table S2 Controls,14,C09,HCT (%),seed 42,682,38.6,38.623432080205625,-2.34e-02
+Table S2 Controls,15,C10,HCT (%),seed 42,683,43.4,43.35211058928209,4.79e-02
+Table S2 Controls,16,C11,HCT (%),seed 42,684,45.8,45.829071896712065,-2.91e-02
+Table S2 Controls,17,C12,HCT (%),seed 42,685,42.3,42.28924748363233,1.08e-02
+Table S2 Controls,18,C13,HCT (%),seed 42,686,42.4,42.43032054996405,-3.03e-02
+Table S2 Controls,19,C14,HCT (%),seed 42,687,39.7,39.6598013897727,4.02e-02
+Table S2 Controls,20,C15,HCT (%),seed 42,688,44.3,44.3101828653234,-1.02e-02
+Table S2 Controls,21,C16,HCT (%),seed 42,689,38.8,38.776915611296474,2.31e-02
+Table S2 Controls,22,C17,HCT (%),seed 42,690,40.1,40.074952745840314,2.50e-02
+Table S2 Controls,23,C18,HCT (%),seed 42,691,41,41.04164616685596,-4.16e-02
+Table S2 Controls,24,C19,HCT (%),seed 42,692,41.8,41.822298597502325,-2.23e-02
+Table S2 Controls,25,C20,HCT (%),seed 42,693,39.3,39.302892457943265,-2.89e-03
+Table S2 Controls,26,C21,HCT (%),seed 42,694,38.1,38.090949835022435,9.05e-03
+Table S2 Controls,27,C22,HCT (%),seed 42,695,42.8,42.80089040319551,-8.90e-04
+Table S2 Controls,28,C23,HCT (%),seed 42,696,39.7,39.74199025578243,-4.20e-02
+Table S2 Controls,29,C24,HCT (%),seed 42,697,42.5,42.521763103514814,-2.18e-02
+Table S2 Controls,30,C25,HCT (%),seed 42,698,38.5,38.466445795104924,3.36e-02
+Table S2 Controls,31,C26,HCT (%),seed 42,699,41.6,41.570830967620765,2.92e-02
+Table S2 Controls,32,C27,HCT (%),seed 42,700,42.1,42.05959960924007,4.04e-02
+Table S2 Controls,33,C28,HCT (%),seed 42,701,37.5,37.492323599813055,7.68e-03
+Table S2 Controls,34,C29,HCT (%),seed 42,702,40.2,40.19774064284225,2.26e-03
+Table S2 Controls,35,C30,HCT (%),seed 42,703,38.3,38.27693943092026,2.31e-02
+Table S2 Controls,36,C31,HCT (%),seed 42,704,37.6,37.602062219491295,-2.06e-03
+Table S2 Controls,37,C32,HCT (%),seed 42,705,46.4,46.40462220770448,-4.62e-03
+Table S2 Controls,38,C33,HCT (%),seed 42,706,40.1,40.06236152725987,3.76e-02
+Table S2 Controls,39,C34,HCT (%),seed 42,707,44.7,44.69380723561903,6.19e-03
+Table S2 Controls,40,C35,HCT (%),seed 42,708,39.4,39.41908622025576,-1.91e-02
+Table S2 Controls,41,C36,HCT (%),seed 42,709,43.5,43.474275861127325,2.57e-02
+Table S2 Controls,42,C37,HCT (%),seed 42,710,44.2,44.22216466895202,-2.22e-02
+Table S2 Controls,43,C38,HCT (%),seed 42,711,42.7,42.65856803577452,4.14e-02
+Table S2 Controls,44,C39,HCT (%),seed 42,712,41.5,41.479973791226506,2.00e-02
+Table S2 Controls,45,C40,HCT (%),seed 42,713,40.9,40.91248868439905,-1.25e-02
+Table S2 Controls,46,C41,HCT (%),seed 42,714,40.3,40.31424853215846,-1.42e-02
+Table S2 Controls,47,C42,HCT (%),seed 42,715,45.8,45.83052687035435,-3.05e-02
+Table S2 Controls,48,C43,HCT (%),seed 42,716,44.9,44.890884373983425,9.12e-03
+Table S2 Controls,49,C44,HCT (%),seed 42,717,46.2,46.16775565133187,3.22e-02
+Table S2 Controls,50,C45,HCT (%),seed 42,718,38.2,38.18082362311267,1.92e-02
+Table S2 Controls,51,C46,HCT (%),seed 42,719,43.9,43.94324101443462,-4.32e-02
+Table S2 Controls,52,C47,HCT (%),seed 42,720,45.9,45.91423433979986,-1.42e-02
+Table S2 Controls,53,C48,HCT (%),seed 42,721,38.7,38.72171412857377,-2.17e-02
+Table S2 Controls,54,C49,HCT (%),seed 42,722,37.6,37.63171453998439,-3.17e-02
+Table S2 Controls,6,C01,PLT (×10³/µl),seed 42,735,353,352.9841189788838,1.59e-02
+Table S2 Controls,7,C02,PLT (×10³/µl),seed 42,736,246,246.33792363297977,-3.38e-01
+Table S2 Controls,8,C03,PLT (×10³/µl),seed 42,737,340,339.651876683747,3.48e-01
+Table S2 Controls,9,C04,PLT (×10³/µl),seed 42,738,257,256.60967988544803,3.90e-01
+Table S2 Controls,10,C05,PLT (×10³/µl),seed 42,739,243,242.92777447347967,7.22e-02
+Table S2 Controls,11,C06,PLT (×10³/µl),seed 42,740,262,261.7895528473134,2.10e-01
+Table S2 Controls,12,C07,PLT (×10³/µl),seed 42,741,226,226.30313231611126,-3.03e-01
+Table S2 Controls,13,C08,PLT (×10³/µl),seed 42,742,324,324.47406363877525,-4.74e-01
+Table S2 Controls,14,C09,PLT (×10³/µl),seed 42,743,271,270.59848582034545,4.02e-01
+Table S2 Controls,15,C10,PLT (×10³/µl),seed 42,744,211,211.0867929322998,-8.68e-02
+Table S2 Controls,16,C11,PLT (×10³/µl),seed 42,745,358,357.90640612040505,9.36e-02
+Table S2 Controls,17,C12,PLT (×10³/µl),seed 42,746,244,244.4560687021065,-4.56e-01
+Table S2 Controls,18,C13,PLT (×10³/µl),seed 42,747,280,279.5816294450775,4.18e-01
+Table S2 Controls,19,C14,PLT (×10³/µl),seed 42,748,359,359.4238644122003,-4.24e-01
+Table S2 Controls,20,C15,PLT (×10³/µl),seed 42,749,297,297.3323591010783,-3.32e-01
+Table S2 Controls,21,C16,PLT (×10³/µl),seed 42,750,186,185.7175689558401,2.82e-01
+Table S2 Controls,22,C17,PLT (×10³/µl),seed 42,751,367,366.7630671949645,2.37e-01
+Table S2 Controls,23,C18,PLT (×10³/µl),seed 42,752,298,298.09577167571194,-9.58e-02
+Table S2 Controls,24,C19,PLT (×10³/µl),seed 42,753,234,233.67923522455897,3.21e-01
+Table S2 Controls,25,C20,PLT (×10³/µl),seed 42,754,191,190.6398559859452,3.60e-01
+Table S2 Controls,26,C21,PLT (×10³/µl),seed 42,755,335,334.6855416394651,3.14e-01
+Table S2 Controls,27,C22,PLT (×10³/µl),seed 42,756,296,296.41600630427297,-4.16e-01
+Table S2 Controls,28,C23,PLT (×10³/µl),seed 42,757,277,277.36144023479073,-3.61e-01
+Table S2 Controls,29,C24,PLT (×10³/µl),seed 42,758,357,356.6563682712107,3.44e-01
+Table S2 Controls,30,C25,PLT (×10³/µl),seed 42,759,333,333.49138646939673,-4.91e-01
+Table S2 Controls,31,C26,PLT (×10³/µl),seed 42,760,193,193.36847354120528,-3.68e-01
+Table S2 Controls,32,C27,PLT (×10³/µl),seed 42,761,229,228.5788549150206,4.21e-01
+Table S2 Controls,33,C28,PLT (×10³/µl),seed 42,762,215,214.66761075918248,3.32e-01
+Table S2 Controls,34,C29,PLT (×10³/µl),seed 42,763,324,323.66818436598896,3.32e-01
+Table S2 Controls,35,C30,PLT (×10³/µl),seed 42,764,167,167.37713564187146,-3.77e-01
+Table S2 Controls,36,C31,PLT (×10³/µl),seed 42,765,285,285.37573067168967,-3.76e-01
+Table S2 Controls,37,C32,PLT (×10³/µl),seed 42,766,328,327.7409108629519,2.59e-01
+Table S2 Controls,38,C33,PLT (×10³/µl),seed 42,767,353,352.88844008758485,1.12e-01
+Table S2 Controls,39,C34,PLT (×10³/µl),seed 42,768,235,235.25798471749965,-2.58e-01
+Table S2 Controls,40,C35,PLT (×10³/µl),seed 42,769,341,340.6766070278428,3.23e-01
+Table S2 Controls,41,C36,PLT (×10³/µl),seed 42,770,184,184.33898213014558,-3.39e-01
+Table S2 Controls,42,C37,PLT (×10³/µl),seed 42,771,346,346.219504181594,-2.20e-01
+Table S2 Controls,43,C38,PLT (×10³/µl),seed 42,772,188,188.04750571303612,-4.75e-02
+Table S2 Controls,44,C39,PLT (×10³/µl),seed 42,773,247,247.40320392328078,-4.03e-01
+Table S2 Controls,45,C40,PLT (×10³/µl),seed 42,774,335,335.4049804715018,-4.05e-01
+Table S2 Controls,46,C41,PLT (×10³/µl),seed 42,775,193,192.98183401673023,1.82e-02
+Table S2 Controls,47,C42,PLT (×10³/µl),seed 42,776,210,210.43530695118113,-4.35e-01
+Table S2 Controls,48,C43,PLT (×10³/µl),seed 42,777,319,318.8955650464746,1.04e-01
+Table S2 Controls,49,C44,PLT (×10³/µl),seed 42,778,318,318.4080380401364,-4.08e-01
+Table S2 Controls,50,C45,PLT (×10³/µl),seed 42,779,301,301.0524792347654,-5.25e-02
+Table S2 Controls,51,C46,PLT (×10³/µl),seed 42,780,313,312.668657782762,3.31e-01
+Table S2 Controls,52,C47,PLT (×10³/µl),seed 42,781,279,279.39937753647115,-3.99e-01
+Table S2 Controls,53,C48,PLT (×10³/µl),seed 42,782,215,215.39579295952962,-3.96e-01
+Table S2 Controls,54,C49,PLT (×10³/µl),seed 42,783,236,236.0531185708623,-5.31e-02
+Table S2 Controls,6,C01,Fibrinogen (mg/dl),seed 42,796,378,377.78129084705023,2.19e-01
+Table S2 Controls,7,C02,Fibrinogen (mg/dl),seed 42,797,312,311.7239730460576,2.76e-01
+Table S2 Controls,8,C03,Fibrinogen (mg/dl),seed 42,798,335,335.3971482978406,-3.97e-01
+Table S2 Controls,9,C04,Fibrinogen (mg/dl),seed 42,799,376,376.0498886119132,-4.99e-02
+Table S2 Controls,10,C05,Fibrinogen (mg/dl),seed 42,800,337,337.30295417641173,-3.03e-01
+Table S2 Controls,11,C06,Fibrinogen (mg/dl),seed 42,801,237,237.45702772456704,-4.57e-01
+Table S2 Controls,12,C07,Fibrinogen (mg/dl),seed 42,802,314,313.73190483002634,2.68e-01
+Table S2 Controls,13,C08,Fibrinogen (mg/dl),seed 42,803,319,319.20870834891406,-2.09e-01
+Table S2 Controls,14,C09,Fibrinogen (mg/dl),seed 42,804,286,286.34352083442946,-3.44e-01
+Table S2 Controls,15,C10,Fibrinogen (mg/dl),seed 42,805,343,342.5599624124501,4.40e-01
+Table S2 Controls,16,C11,Fibrinogen (mg/dl),seed 42,806,378,378.18606265842266,-1.86e-01
+Table S2 Controls,17,C12,Fibrinogen (mg/dl),seed 42,807,377,376.60233232321974,3.98e-01
+Table S2 Controls,18,C13,Fibrinogen (mg/dl),seed 42,808,291,291.1510868527438,-1.51e-01
+Table S2 Controls,19,C14,Fibrinogen (mg/dl),seed 42,809,230,230.38284825133596,-3.83e-01
+Table S2 Controls,20,C15,Fibrinogen (mg/dl),seed 42,810,387,387.2714158132202,-2.71e-01
+Table S2 Controls,21,C16,Fibrinogen (mg/dl),seed 42,811,361,361.00165556026815,-1.66e-03
+Table S2 Controls,22,C17,Fibrinogen (mg/dl),seed 42,812,232,232.43928261658803,-4.39e-01
+Table S2 Controls,23,C18,Fibrinogen (mg/dl),seed 42,813,376,375.751538871127,2.48e-01
+Table S2 Controls,24,C19,Fibrinogen (mg/dl),seed 42,814,367,366.5813451711831,4.19e-01
+Table S2 Controls,25,C20,Fibrinogen (mg/dl),seed 42,815,303,303.390850282693,-3.91e-01
+Table S2 Controls,26,C21,Fibrinogen (mg/dl),seed 42,816,316,316.42957843408726,-4.30e-01
+Table S2 Controls,27,C22,Fibrinogen (mg/dl),seed 42,817,282,281.82048669662345,1.80e-01
+Table S2 Controls,28,C23,Fibrinogen (mg/dl),seed 42,818,220,219.85709498796564,1.43e-01
+Table S2 Controls,29,C24,Fibrinogen (mg/dl),seed 42,819,270,270.33550349626216,-3.36e-01
+Table S2 Controls,30,C25,Fibrinogen (mg/dl),seed 42,820,355,354.51362074764205,4.86e-01
+Table S2 Controls,31,C26,Fibrinogen (mg/dl),seed 42,821,211,210.83376414082852,1.66e-01
+Table S2 Controls,32,C27,Fibrinogen (mg/dl),seed 42,822,270,270.029850904406,-2.99e-02
+Table S2 Controls,33,C28,Fibrinogen (mg/dl),seed 42,823,282,281.6703648463698,3.30e-01
+Table S2 Controls,34,C29,Fibrinogen (mg/dl),seed 42,824,307,306.73120852882613,2.69e-01
+Table S2 Controls,35,C30,Fibrinogen (mg/dl),seed 42,825,376,375.5740109542969,4.26e-01
+Table S2 Controls,36,C31,Fibrinogen (mg/dl),seed 42,826,272,272.342278985873,-3.42e-01
+Table S2 Controls,37,C32,Fibrinogen (mg/dl),seed 42,827,272,272.451576341321,-4.52e-01
+Table S2 Controls,38,C33,Fibrinogen (mg/dl),seed 42,828,343,342.75022465975474,2.50e-01
+Table S2 Controls,39,C34,Fibrinogen (mg/dl),seed 42,829,291,291.3992293601653,-3.99e-01
+Table S2 Controls,40,C35,Fibrinogen (mg/dl),seed 42,830,250,250.42886812919676,-4.29e-01
+Table S2 Controls,41,C36,Fibrinogen (mg/dl),seed 42,831,291,291.4391129038848,-4.39e-01
+Table S2 Controls,42,C37,Fibrinogen (mg/dl),seed 42,832,235,235.35426366836398,-3.54e-01
+Table S2 Controls,43,C38,Fibrinogen (mg/dl),seed 42,833,242,241.7496575711202,2.50e-01
+Table S2 Controls,44,C39,Fibrinogen (mg/dl),seed 42,834,300,299.70619909310636,2.94e-01
+Table S2 Controls,45,C40,Fibrinogen (mg/dl),seed 42,835,285,285.4065809108186,-4.07e-01
+Table S2 Controls,46,C41,Fibrinogen (mg/dl),seed 42,836,375,374.672262192258,3.28e-01
+Table S2 Controls,47,C42,Fibrinogen (mg/dl),seed 42,837,275,275.23090184099397,-2.31e-01
+Table S2 Controls,48,C43,Fibrinogen (mg/dl),seed 42,838,315,314.50590305004783,4.94e-01
+Table S2 Controls,49,C44,Fibrinogen (mg/dl),seed 42,839,324,323.8075718255155,1.92e-01
+Table S2 Controls,50,C45,Fibrinogen (mg/dl),seed 42,840,212,212.35700218590006,-3.57e-01
+Table S2 Controls,51,C46,Fibrinogen (mg/dl),seed 42,841,329,329.4367269630079,-4.37e-01
+Table S2 Controls,52,C47,Fibrinogen (mg/dl),seed 42,842,242,242.04647403655525,-4.65e-02
+Table S2 Controls,53,C48,Fibrinogen (mg/dl),seed 42,843,383,382.9926571445019,7.34e-03
+Table S2 Controls,54,C49,Fibrinogen (mg/dl),seed 42,844,237,236.75929099556032,2.41e-01
+Table S2 Controls,6,C01,APTT (s),seed 42,854,28.7,28.74368694409706,-4.37e-02
+Table S2 Controls,7,C02,APTT (s),seed 42,855,28.6,28.620845625641167,-2.08e-02
+Table S2 Controls,8,C03,APTT (s),seed 42,856,27.3,27.310672176708806,-1.07e-02
+Table S2 Controls,9,C04,APTT (s),seed 42,857,31,31.012569033434993,-1.26e-02
+Table S2 Controls,10,C05,APTT (s),seed 42,858,31.8,31.80114963273224,-1.15e-03
+Table S2 Controls,11,C06,APTT (s),seed 42,859,27.6,27.558523435140994,4.15e-02
+Table S2 Controls,12,C07,APTT (s),seed 42,860,33.6,33.59198474190759,8.02e-03
+Table S2 Controls,13,C08,APTT (s),seed 42,861,30.9,30.852955095358233,4.70e-02
+Table S2 Controls,14,C09,APTT (s),seed 42,862,31.5,31.45731728928443,4.27e-02
+Table S2 Controls,15,C10,APTT (s),seed 42,863,30.7,30.74648334897494,-4.65e-02
+Table S2 Controls,16,C11,APTT (s),seed 42,864,30.4,30.406486017440272,-6.49e-03
+Table S2 Controls,17,C12,APTT (s),seed 42,865,31.8,31.756942816119853,4.31e-02
+Table S2 Controls,18,C13,APTT (s),seed 42,866,28.3,28.319542090411055,-1.95e-02
+Table S2 Controls,19,C14,APTT (s),seed 42,867,28.5,28.546389109209805,-4.64e-02
+Table S2 Controls,20,C15,APTT (s),seed 42,868,34.3,34.3251777786149,-2.52e-02
+Table S2 Controls,21,C16,APTT (s),seed 42,869,35,35.04198142813588,-4.20e-02
+Table S2 Controls,22,C17,APTT (s),seed 42,870,30.2,30.1731291883779,2.69e-02
+Table S2 Controls,23,C18,APTT (s),seed 42,871,29.3,29.301329721720208,-1.33e-03
+Table S2 Controls,24,C19,APTT (s),seed 42,872,32.5,32.473996117531634,2.60e-02
+Table S2 Controls,25,C20,APTT (s),seed 42,873,30.5,30.47424045433382,2.58e-02
+Table S2 Controls,26,C21,APTT (s),seed 42,874,27.2,27.21578402311293,-1.58e-02
+Table S2 Controls,27,C22,APTT (s),seed 42,875,28.3,28.327297077612617,-2.73e-02
+Table S2 Controls,28,C23,APTT (s),seed 42,876,33.1,33.08576394520288,1.42e-02
+Table S2 Controls,29,C24,APTT (s),seed 42,877,32.6,32.600853506236284,-8.54e-04
+Table S2 Controls,30,C25,APTT (s),seed 42,878,27.2,27.23031593627961,-3.03e-02
+Table S2 Controls,31,C26,APTT (s),seed 42,879,28.9,28.88676337643007,1.32e-02
+Table S2 Controls,32,C27,APTT (s),seed 42,880,29,28.964135770998606,3.59e-02
+Table S2 Controls,33,C28,APTT (s),seed 42,881,32.7,32.71108832058919,-1.11e-02
+Table S2 Controls,34,C29,APTT (s),seed 42,882,27.2,27.167539570912094,3.25e-02
+Table S2 Controls,35,C30,APTT (s),seed 42,883,27.9,27.884922946868876,1.51e-02
+Table S2 Controls,36,C31,APTT (s),seed 42,884,33.8,33.79928672567211,7.13e-04
+Table S2 Controls,37,C32,APTT (s),seed 42,885,28.5,28.517629627461837,-1.76e-02
+Table S2 Controls,38,C33,APTT (s),seed 42,886,32.5,32.54834191674094,-4.83e-02
+Table S2 Controls,39,C34,APTT (s),seed 42,887,29,29.024553638897174,-2.46e-02
+Table S2 Controls,40,C35,APTT (s),seed 42,888,27.8,27.845251838454434,-4.53e-02
+Table S2 Controls,41,C36,APTT (s),seed 42,889,29.1,29.06696362349536,3.30e-02
+Table S2 Controls,42,C37,APTT (s),seed 42,890,33.1,33.139268920773105,-3.93e-02
+Table S2 Controls,43,C38,APTT (s),seed 42,891,34.3,34.273419978903426,2.66e-02
+Table S2 Controls,44,C39,APTT (s),seed 42,892,34.1,34.05686884881943,4.31e-02
+Table S2 Controls,45,C40,APTT (s),seed 42,893,30.4,30.376060001756866,2.39e-02
+Table S2 Controls,46,C41,APTT (s),seed 42,894,32.7,32.678723660850494,2.13e-02
+Table S2 Controls,47,C42,APTT (s),seed 42,895,28.7,28.74236651103448,-4.24e-02
+Table S2 Controls,48,C43,APTT (s),seed 42,896,29.5,29.491755707218612,8.24e-03
+Table S2 Controls,49,C44,APTT (s),seed 42,897,34.6,34.61885445742952,-1.89e-02
+Table S2 Controls,50,C45,APTT (s),seed 42,898,27.1,27.110516349841255,-1.05e-02
+Table S2 Controls,51,C46,APTT (s),seed 42,899,27.7,27.726822512262977,-2.68e-02
+Table S2 Controls,52,C47,APTT (s),seed 42,900,28.8,28.767033168741232,3.30e-02
+Table S2 Controls,53,C48,APTT (s),seed 42,901,27.2,27.225523732927467,-2.55e-02
+Table S2 Controls,54,C49,APTT (s),seed 42,902,28.5,28.542201198263278,-4.22e-02
+Table S2 Controls,55,C50,APTT (s),seed 42,903,32,31.955853268242382,4.41e-02
+Table S2 Controls,56,C51,APTT (s),seed 42,904,30.6,30.58210868003623,1.79e-02
+Table S2 Controls,57,C52,APTT (s),seed 42,905,34.6,34.587709544154286,1.23e-02
+Table S2 Controls,6,C01,INR,seed 42,915,0.98,0.980837958740595,-8.38e-04
+Table S2 Controls,7,C02,INR,seed 42,916,0.94,0.9383397278625752,1.66e-03
+Table S2 Controls,8,C03,INR,seed 42,917,1.13,1.1345359920886469,-4.54e-03
+Table S2 Controls,9,C04,INR,seed 42,918,1.08,1.0790817382479283,9.18e-04
+Table S2 Controls,10,C05,INR,seed 42,919,0.89,0.8920339527299357,-2.03e-03
+Table S2 Controls,11,C06,INR,seed 42,920,1.11,1.1105403927693738,-5.40e-04
+Table S2 Controls,12,C07,INR,seed 42,921,1,0.996229359474854,3.77e-03
+Table S2 Controls,13,C08,INR,seed 42,922,1.12,1.1183656680682275,1.63e-03
+Table S2 Controls,14,C09,INR,seed 42,923,1.09,1.0899565767841946,4.34e-05
+Table S2 Controls,15,C10,INR,seed 42,924,0.98,0.97756405134077,2.44e-03
+Table S2 Controls,16,C11,INR,seed 42,925,0.86,0.8567407924960352,3.26e-03
+Table S2 Controls,17,C12,INR,seed 42,926,0.93,0.9306032078154838,-6.03e-04
+Table S2 Controls,18,C13,INR,seed 42,927,1.01,1.01249026439826,-2.49e-03
+Table S2 Controls,19,C14,INR,seed 42,928,1.04,1.0400434659478441,-4.35e-05
+Table S2 Controls,20,C15,INR,seed 42,929,0.93,0.9273663056299607,2.63e-03
+Table S2 Controls,21,C16,INR,seed 42,930,0.89,0.8918068222218473,-1.81e-03
+Table S2 Controls,22,C17,INR,seed 42,931,1.1,1.1004790710397896,-4.79e-04
+Table S2 Controls,23,C18,INR,seed 42,932,1.15,1.1453206542110657,4.68e-03
+Table S2 Controls,24,C19,INR,seed 42,933,1.01,1.0077070546908058,2.29e-03
+Table S2 Controls,25,C20,INR,seed 42,934,0.9,0.901503785754491,-1.50e-03
+Table S2 Controls,26,C21,INR,seed 42,935,0.93,0.9316921979558107,-1.69e-03
+Table S2 Controls,27,C22,INR,seed 42,936,0.86,0.8555172029642399,4.48e-03
+Table S2 Controls,28,C23,INR,seed 42,937,1.12,1.1242896419681496,-4.29e-03
+Table S2 Controls,29,C24,INR,seed 42,938,0.89,0.8853253248670423,4.67e-03
+Table S2 Controls,30,C25,INR,seed 42,939,1.02,1.0229549426542761,-2.95e-03
+Table S2 Controls,31,C26,INR,seed 42,940,0.93,0.9322165662061618,-2.22e-03
+Table S2 Controls,32,C27,INR,seed 42,941,1.02,1.016253400754738,3.75e-03
+Table S2 Controls,33,C28,INR,seed 42,942,1.05,1.0454261165055592,4.57e-03
+Table S2 Controls,34,C29,INR,seed 42,943,1.1,1.0989225411121604,1.08e-03
+Table S2 Controls,35,C30,INR,seed 42,944,0.91,0.911926381528181,-1.93e-03
+Table S2 Controls,36,C31,INR,seed 42,945,0.85,0.8532987485975441,-3.30e-03
+Table S2 Controls,37,C32,INR,seed 42,946,0.89,0.8910656890206422,-1.07e-03
+Table S2 Controls,38,C33,INR,seed 42,947,1.12,1.1200055925544314,-5.59e-06
+Table S2 Controls,39,C34,INR,seed 42,948,1.11,1.1121670232687546,-2.17e-03
+Table S2 Controls,40,C35,INR,seed 42,949,1.03,1.0292239306510924,7.76e-04
+Table S2 Controls,41,C36,INR,seed 42,950,1.03,1.030155058130096,-1.55e-04
+Table S2 Controls,42,C37,INR,seed 42,951,1.05,1.0495110023638765,4.89e-04
+Table S2 Controls,43,C38,INR,seed 42,952,0.9,0.9026113835870349,-2.61e-03
+Table S2 Controls,44,C39,INR,seed 42,953,1.12,1.1243235837774879,-4.32e-03
+Table S2 Controls,45,C40,INR,seed 42,954,0.98,0.975631157467622,4.37e-03
+Table S2 Controls,46,C41,INR,seed 42,955,0.96,0.9649415584748492,-4.94e-03
+Table S2 Controls,47,C42,INR,seed 42,956,1.01,1.0056753115848514,4.32e-03
+Table S2 Controls,48,C43,INR,seed 42,957,0.86,0.8640897900325165,-4.09e-03
+Table S2 Controls,49,C44,INR,seed 42,958,0.9,0.8998850106268238,1.15e-04
+Table S2 Controls,50,C45,INR,seed 42,959,1.07,1.0714100849279111,-1.41e-03
+Table S2 Controls,51,C46,INR,seed 42,960,0.87,0.8748396003775379,-4.84e-03
+Table S2 Controls,52,C47,INR,seed 42,961,1.03,1.0309456328399165,-9.46e-04
+Table S2 Controls,53,C48,INR,seed 42,962,0.92,0.9236047329043963,-3.60e-03
+Table S2 Controls,54,C49,INR,seed 42,963,0.97,0.9667886842125929,3.21e-03
+Table S2 Controls,55,C50,INR,seed 42,964,0.94,0.9366081210312099,3.39e-03
+Table S2 Controls,56,C51,INR,seed 42,965,0.96,0.9567018149394847,3.30e-03
+Table S2 Controls,57,C52,INR,seed 42,966,1.07,1.0657137715552736,4.29e-03
+Table S2 Controls,6,C01,CRP (mg/l),seed 42,976,2.2,2.2042493782408155,-4.25e-03
+Table S2 Controls,7,C02,CRP (mg/l),seed 42,977,0.5,0.4645626031496011,3.54e-02
+Table S2 Controls,8,C03,CRP (mg/l),seed 42,978,1.9,1.8883719910439565,1.16e-02
+Table S2 Controls,9,C04,CRP (mg/l),seed 42,979,2.2,2.2098971165340453,-9.90e-03
+Table S2 Controls,10,C05,CRP (mg/l),seed 42,980,1.4,1.3695804506142748,3.04e-02
+Table S2 Controls,11,C06,CRP (mg/l),seed 42,981,2.8,2.7669190519866302,3.31e-02
+Table S2 Controls,12,C07,CRP (mg/l),seed 42,982,0.6,0.6411144100280698,-4.11e-02
+Table S2 Controls,13,C08,CRP (mg/l),seed 42,983,0.5,0.540440901554588,-4.04e-02
+Table S2 Controls,14,C09,CRP (mg/l),seed 42,984,2.6,2.6302040198515306,-3.02e-02
+Table S2 Controls,15,C10,CRP (mg/l),seed 42,985,1.9,1.8855722118598353,1.44e-02
+Table S2 Controls,16,C11,CRP (mg/l),seed 42,986,2.5,2.5028876685687553,-2.89e-03
+Table S2 Controls,17,C12,CRP (mg/l),seed 42,987,1.7,1.6914474835319881,8.55e-03
+Table S2 Controls,18,C13,CRP (mg/l),seed 42,988,1.1,1.0884865063651419,1.15e-02
+Table S2 Controls,19,C14,CRP (mg/l),seed 42,989,2.9,2.921127416557439,-2.11e-02
+Table S2 Controls,20,C15,CRP (mg/l),seed 42,990,2.9,2.8581308127007334,4.19e-02
+Table S2 Controls,21,C16,CRP (mg/l),seed 42,991,2.5,2.5230287067341655,-2.30e-02
+Table S2 Controls,22,C17,CRP (mg/l),seed 42,992,1.2,1.1708644391358807,2.91e-02
+Table S2 Controls,23,C18,CRP (mg/l),seed 42,993,2.2,2.1887381339810785,1.13e-02
+Table S2 Controls,24,C19,CRP (mg/l),seed 42,994,1.5,1.4551164702080859,4.49e-02
+Table S2 Controls,25,C20,CRP (mg/l),seed 42,995,0.6,0.5930626346452292,6.94e-03
+Table S2 Controls,26,C21,CRP (mg/l),seed 42,996,3.2,3.235403441479177,-3.54e-02
+Table S2 Controls,27,C22,CRP (mg/l),seed 42,997,0.7,0.7378196189406765,-3.78e-02
+Table S2 Controls,28,C23,CRP (mg/l),seed 42,998,3.3,3.340759532226568,-4.08e-02
+Table S2 Controls,29,C24,CRP (mg/l),seed 42,999,1.7,1.7272184734654585,-2.72e-02
+Table S2 Controls,30,C25,CRP (mg/l),seed 42,1000,0.9,0.8924253722835829,7.57e-03
+Table S2 Controls,31,C26,CRP (mg/l),seed 42,1001,2,2.034083031610746,-3.41e-02
+Table S2 Controls,32,C27,CRP (mg/l),seed 42,1002,3.1,3.0934266748045065,6.57e-03
+Table S2 Controls,33,C28,CRP (mg/l),seed 42,1003,2.6,2.643119636510596,-4.31e-02
+Table S2 Controls,34,C29,CRP (mg/l),seed 42,1004,2.9,2.8809956731566393,1.90e-02
+Table S2 Controls,35,C30,CRP (mg/l),seed 42,1005,2.4,2.4081067734742954,-8.11e-03
+Table S2 Controls,36,C31,CRP (mg/l),seed 42,1006,2.5,2.5152850064571277,-1.53e-02
+Table S2 Controls,37,C32,CRP (mg/l),seed 42,1007,3,3.0174260850090215,-1.74e-02
+Table S2 Controls,38,C33,CRP (mg/l),seed 42,1008,1.1,1.098937628349395,1.06e-03
+Table S2 Controls,39,C34,CRP (mg/l),seed 42,1009,1.9,1.8661598836580497,3.38e-02
+Table S2 Controls,40,C35,CRP (mg/l),seed 42,1010,1,1.0078702138227271,-7.87e-03
+Table S2 Controls,41,C36,CRP (mg/l),seed 42,1011,3.5,3.4605376255892706,3.95e-02
+Table S2 Controls,42,C37,CRP (mg/l),seed 42,1012,3.3,3.3209898869971624,-2.10e-02
+Table S2 Controls,43,C38,CRP (mg/l),seed 42,1013,0.4,0.42616579637921886,-2.62e-02
+Table S2 Controls,44,C39,CRP (mg/l),seed 42,1014,2.6,2.557840552050203,4.22e-02
+Table S2 Controls,45,C40,CRP (mg/l),seed 42,1015,3.3,3.2607946157301306,3.92e-02
+Table S2 Controls,46,C41,CRP (mg/l),seed 42,1016,0.9,0.8778411044074672,2.22e-02
+Table S2 Controls,47,C42,CRP (mg/l),seed 42,1017,2.1,2.117424737768414,-1.74e-02
+Table S2 Controls,48,C43,CRP (mg/l),seed 42,1018,3.2,3.2295625522817337,-2.96e-02
+Table S2 Controls,49,C44,CRP (mg/l),seed 42,1019,0.4,0.4086271314745563,-8.63e-03
+Table S2 Controls,50,C45,CRP (mg/l),seed 42,1020,2.5,2.5317448551898876,-3.17e-02
+Table S2 Controls,51,C46,CRP (mg/l),seed 42,1021,1.3,1.2515168235921625,4.85e-02
+Table S2 Controls,52,C47,CRP (mg/l),seed 42,1022,3.3,3.2580678252048973,4.19e-02
+Table S2 Controls,53,C48,CRP (mg/l),seed 42,1023,3.4,3.4073863845291767,-7.39e-03
+Table S2 Controls,54,C49,CRP (mg/l),seed 42,1024,3.3,3.3216527651629884,-2.17e-02
+Table S2 Controls,55,C50,CRP (mg/l),seed 42,1025,1.8,1.8174854933038842,-1.75e-02
+Table S2 Controls,56,C51,CRP (mg/l),seed 42,1026,3.1,3.058536483165803,4.15e-02
+Table S2 Controls,57,C52,CRP (mg/l),seed 42,1027,3,3.0025580753122254,-2.56e-03
+Table S2 Controls,6,C01,Creatinine (mg/dl),seed 42,1037,0.84,0.8399067086115046,9.33e-05
+Table S2 Controls,7,C02,Creatinine (mg/dl),seed 42,1038,0.58,0.576142536319577,3.86e-03
+Table S2 Controls,8,C03,Creatinine (mg/dl),seed 42,1039,0.68,0.6761161351322442,3.88e-03
+Table S2 Controls,9,C04,Creatinine (mg/dl),seed 42,1040,0.77,0.765796516950135,4.20e-03
+Table S2 Controls,10,C05,Creatinine (mg/dl),seed 42,1041,0.87,0.8662892659355854,3.71e-03
+Table S2 Controls,11,C06,Creatinine (mg/dl),seed 42,1042,0.68,0.677501001172828,2.50e-03
+Table S2 Controls,12,C07,Creatinine (mg/dl),seed 42,1043,0.8,0.8003565505748037,-3.57e-04
+Table S2 Controls,13,C08,Creatinine (mg/dl),seed 42,1044,0.9,0.9043910992944749,-4.39e-03
+Table S2 Controls,14,C09,Creatinine (mg/dl),seed 42,1045,0.8,0.7963452752729219,3.65e-03
+Table S2 Controls,15,C10,Creatinine (mg/dl),seed 42,1046,0.64,0.6431837899014535,-3.18e-03
+Table S2 Controls,16,C11,Creatinine (mg/dl),seed 42,1047,0.56,0.5597603126226153,2.40e-04
+Table S2 Controls,17,C12,Creatinine (mg/dl),seed 42,1048,0.9,0.898039549560372,1.96e-03
+Table S2 Controls,18,C13,Creatinine (mg/dl),seed 42,1049,0.56,0.5585077643401549,1.49e-03
+Table S2 Controls,19,C14,Creatinine (mg/dl),seed 42,1050,0.9,0.8998806690736798,1.19e-04
+Table S2 Controls,20,C15,Creatinine (mg/dl),seed 42,1051,0.76,0.7615748536108848,-1.57e-03
+Table S2 Controls,21,C16,Creatinine (mg/dl),seed 42,1052,0.93,0.9256270794051585,4.37e-03
+Table S2 Controls,22,C17,Creatinine (mg/dl),seed 42,1053,0.87,0.8695132943094662,4.87e-04
+Table S2 Controls,23,C18,Creatinine (mg/dl),seed 42,1054,0.95,0.949173644213335,8.26e-04
+Table S2 Controls,24,C19,Creatinine (mg/dl),seed 42,1055,0.69,0.6902847261806841,-2.85e-04
+Table S2 Controls,25,C20,Creatinine (mg/dl),seed 42,1056,0.86,0.8568753155724509,3.12e-03
+Table S2 Controls,26,C21,Creatinine (mg/dl),seed 42,1057,0.71,0.7107723654436969,-7.72e-04
+Table S2 Controls,27,C22,Creatinine (mg/dl),seed 42,1058,0.74,0.7419502481215636,-1.95e-03
+Table S2 Controls,28,C23,Creatinine (mg/dl),seed 42,1059,0.8,0.8010021852873481,-1.00e-03
+Table S2 Controls,29,C24,Creatinine (mg/dl),seed 42,1060,0.9,0.8994708456745355,5.29e-04
+Table S2 Controls,30,C25,Creatinine (mg/dl),seed 42,1061,0.94,0.943633387679718,-3.63e-03
+Table S2 Controls,31,C26,Creatinine (mg/dl),seed 42,1062,0.86,0.8573093655458073,2.69e-03
+Table S2 Controls,32,C27,Creatinine (mg/dl),seed 42,1063,0.72,0.7171067128669335,2.89e-03
+Table S2 Controls,33,C28,Creatinine (mg/dl),seed 42,1064,0.72,0.7185428009108281,1.46e-03
+Table S2 Controls,34,C29,Creatinine (mg/dl),seed 42,1065,0.85,0.8450329206355567,4.97e-03
+Table S2 Controls,35,C30,Creatinine (mg/dl),seed 42,1066,0.65,0.645510858307321,4.49e-03
+Table S2 Controls,36,C31,Creatinine (mg/dl),seed 42,1067,0.59,0.5941896452525579,-4.19e-03
+Table S2 Controls,37,C32,Creatinine (mg/dl),seed 42,1068,0.69,0.6918488630563107,-1.85e-03
+Table S2 Controls,38,C33,Creatinine (mg/dl),seed 42,1069,0.66,0.6648955966616328,-4.90e-03
+Table S2 Controls,39,C34,Creatinine (mg/dl),seed 42,1070,0.67,0.6685232481823961,1.48e-03
+Table S2 Controls,40,C35,Creatinine (mg/dl),seed 42,1071,0.64,0.643443100419964,-3.44e-03
+Table S2 Controls,41,C36,Creatinine (mg/dl),seed 42,1072,0.57,0.5668372758545448,3.16e-03
+Table S2 Controls,42,C37,Creatinine (mg/dl),seed 42,1073,0.56,0.5571495738933656,2.85e-03
+Table S2 Controls,43,C38,Creatinine (mg/dl),seed 42,1074,0.95,0.9450889558944127,4.91e-03
+Table S2 Controls,44,C39,Creatinine (mg/dl),seed 42,1075,0.72,0.721109253494345,-1.11e-03
+Table S2 Controls,45,C40,Creatinine (mg/dl),seed 42,1076,0.7,0.7037306588638728,-3.73e-03
+Table S2 Controls,46,C41,Creatinine (mg/dl),seed 42,1077,0.82,0.821858913077228,-1.86e-03
+Table S2 Controls,47,C42,Creatinine (mg/dl),seed 42,1078,0.64,0.6373015551460257,2.70e-03
+Table S2 Controls,48,C43,Creatinine (mg/dl),seed 42,1079,0.93,0.9299844735800902,1.55e-05
+Table S2 Controls,49,C44,Creatinine (mg/dl),seed 42,1080,0.86,0.8645380057662209,-4.54e-03
+Table S2 Controls,50,C45,Creatinine (mg/dl),seed 42,1081,0.59,0.5857644009249039,4.24e-03
+Table S2 Controls,51,C46,Creatinine (mg/dl),seed 42,1082,0.72,0.7170323103139714,2.97e-03
+Table S2 Controls,52,C47,Creatinine (mg/dl),seed 42,1083,0.9,0.9016473230248659,-1.65e-03
+Table S2 Controls,53,C48,Creatinine (mg/dl),seed 42,1084,0.93,0.9278928089165641,2.11e-03
+Table S2 Controls,54,C49,Creatinine (mg/dl),seed 42,1085,0.74,0.7369606044999479,3.04e-03
+Table S2 Controls,55,C50,Creatinine (mg/dl),seed 42,1086,0.8,0.7953645556842831,4.64e-03
+Table S2 Controls,56,C51,Creatinine (mg/dl),seed 42,1087,0.62,0.6168135784368302,3.19e-03
+Table S2 Controls,57,C52,Creatinine (mg/dl),seed 42,1088,0.95,0.9464674504547907,3.53e-03
+Table S2 Controls,6,C01,Urea (mg/dl),seed 42,1098,36.7,36.71002736560208,-1.00e-02
+Table S2 Controls,7,C02,Urea (mg/dl),seed 42,1099,26.4,26.403006220001522,-3.01e-03
+Table S2 Controls,8,C03,Urea (mg/dl),seed 42,1100,19.4,19.388224237521513,1.18e-02
+Table S2 Controls,9,C04,Urea (mg/dl),seed 42,1101,41.3,41.25846312337947,4.15e-02
+Table S2 Controls,10,C05,Urea (mg/dl),seed 42,1102,39.2,39.21086123912222,-1.09e-02
+Table S2 Controls,11,C06,Urea (mg/dl),seed 42,1103,40.3,40.26605479668511,3.39e-02
+Table S2 Controls,12,C07,Urea (mg/dl),seed 42,1104,41.9,41.877787743514446,2.22e-02
+Table S2 Controls,13,C08,Urea (mg/dl),seed 42,1105,22.2,22.173485981267696,2.65e-02
+Table S2 Controls,14,C09,Urea (mg/dl),seed 42,1106,27.5,27.50980845366381,-9.81e-03
+Table S2 Controls,15,C10,Urea (mg/dl),seed 42,1107,36.2,36.19772341689819,2.28e-03
+Table S2 Controls,16,C11,Urea (mg/dl),seed 42,1108,34.7,34.704494833291015,-4.49e-03
+Table S2 Controls,17,C12,Urea (mg/dl),seed 42,1109,21.7,21.69350175215652,6.50e-03
+Table S2 Controls,18,C13,Urea (mg/dl),seed 42,1110,37.6,37.579994999774826,2.00e-02
+Table S2 Controls,19,C14,Urea (mg/dl),seed 42,1111,23.4,23.386573724079856,1.34e-02
+Table S2 Controls,20,C15,Urea (mg/dl),seed 42,1112,23.4,23.371622755742955,2.84e-02
+Table S2 Controls,21,C16,Urea (mg/dl),seed 42,1113,30.9,30.887386149441927,1.26e-02
+Table S2 Controls,22,C17,Urea (mg/dl),seed 42,1114,32.2,32.23055843620088,-3.06e-02
+Table S2 Controls,23,C18,Urea (mg/dl),seed 42,1115,31.9,31.92206898810747,-2.21e-02
+Table S2 Controls,24,C19,Urea (mg/dl),seed 42,1116,20.2,20.195684097546117,4.32e-03
+Table S2 Controls,25,C20,Urea (mg/dl),seed 42,1117,39.1,39.05906070312913,4.09e-02
+Table S2 Controls,26,C21,Urea (mg/dl),seed 42,1118,24.4,24.374401022128946,2.56e-02
+Table S2 Controls,27,C22,Urea (mg/dl),seed 42,1119,21.1,21.1083581107873,-8.36e-03
+Table S2 Controls,28,C23,Urea (mg/dl),seed 42,1120,39.3,39.32995391685545,-3.00e-02
+Table S2 Controls,29,C24,Urea (mg/dl),seed 42,1121,40.9,40.93563595751408,-3.56e-02
+Table S2 Controls,30,C25,Urea (mg/dl),seed 42,1122,38.7,38.69106281437082,8.94e-03
+Table S2 Controls,31,C26,Urea (mg/dl),seed 42,1123,37.4,37.42838579339707,-2.84e-02
+Table S2 Controls,32,C27,Urea (mg/dl),seed 42,1124,33.7,33.72580753533652,-2.58e-02
+Table S2 Controls,33,C28,Urea (mg/dl),seed 42,1125,31.2,31.22057689461934,-2.06e-02
+Table S2 Controls,34,C29,Urea (mg/dl),seed 42,1126,20.1,20.087682237873842,1.23e-02
+Table S2 Controls,35,C30,Urea (mg/dl),seed 42,1127,27.8,27.80287711369677,-2.88e-03
+Table S2 Controls,36,C31,Urea (mg/dl),seed 42,1128,26.9,26.944524408295536,-4.45e-02
+Table S2 Controls,37,C32,Urea (mg/dl),seed 42,1129,24.2,24.234090810247828,-3.41e-02
+Table S2 Controls,38,C33,Urea (mg/dl),seed 42,1130,35.4,35.36208272852604,3.79e-02
+Table S2 Controls,39,C34,Urea (mg/dl),seed 42,1131,29.9,29.901017641890498,-1.02e-03
+Table S2 Controls,40,C35,Urea (mg/dl),seed 42,1132,19.9,19.94510918178355,-4.51e-02
+Table S2 Controls,41,C36,Urea (mg/dl),seed 42,1133,23.3,23.284396846795474,1.56e-02
+Table S2 Controls,42,C37,Urea (mg/dl),seed 42,1134,34.4,34.3982103278303,1.79e-03
+Table S2 Controls,43,C38,Urea (mg/dl),seed 42,1135,19.8,19.827140627767204,-2.71e-02
+Table S2 Controls,44,C39,Urea (mg/dl),seed 42,1136,38.4,38.428965937170446,-2.90e-02
+Table S2 Controls,45,C40,Urea (mg/dl),seed 42,1137,29.9,29.883516648335384,1.65e-02
+Table S2 Controls,46,C41,Urea (mg/dl),seed 42,1138,29.5,29.534077855839552,-3.41e-02
+Table S2 Controls,47,C42,Urea (mg/dl),seed 42,1139,32.2,32.21778683182842,-1.78e-02
+Table S2 Controls,48,C43,Urea (mg/dl),seed 42,1140,37.8,37.79234318220358,7.66e-03
+Table S2 Controls,49,C44,Urea (mg/dl),seed 42,1141,26.3,26.347420989652633,-4.74e-02
+Table S2 Controls,50,C45,Urea (mg/dl),seed 42,1142,34.3,34.272387661417525,2.76e-02
+Table S2 Controls,51,C46,Urea (mg/dl),seed 42,1143,31.6,31.577567135898985,2.24e-02
+Table S2 Controls,52,C47,Urea (mg/dl),seed 42,1144,24.4,24.40867848406611,-8.68e-03
+Table S2 Controls,53,C48,Urea (mg/dl),seed 42,1145,39.1,39.08711967252379,1.29e-02
+Table S2 Controls,54,C49,Urea (mg/dl),seed 42,1146,37.1,37.138224518566275,-3.82e-02
+Table S2 Controls,55,C50,Urea (mg/dl),seed 42,1147,33.8,33.80284403180221,-2.84e-03
+Table S2 Controls,56,C51,Urea (mg/dl),seed 42,1148,38.4,38.413961498261806,-1.40e-02
+Table S2 Controls,57,C52,Urea (mg/dl),seed 42,1149,38.8,38.81506082303525,-1.51e-02
+Table S2 Controls,6,C01,Uric acid (mg/dl),seed 42,1159,2.9,2.8877418491036773,1.23e-02
+Table S2 Controls,7,C02,Uric acid (mg/dl),seed 42,1160,5.3,5.277450251694288,2.25e-02
+Table S2 Controls,8,C03,Uric acid (mg/dl),seed 42,1161,3.2,3.1866096024203356,1.34e-02
+Table S2 Controls,9,C04,Uric acid (mg/dl),seed 42,1162,3.8,3.8053565627774253,-5.36e-03
+Table S2 Controls,10,C05,Uric acid (mg/dl),seed 42,1163,5,5.030524768874823,-3.05e-02
+Table S2 Controls,11,C06,Uric acid (mg/dl),seed 42,1164,3.3,3.2822796881449245,1.77e-02
+Table S2 Controls,12,C07,Uric acid (mg/dl),seed 42,1165,5.3,5.253901072357186,4.61e-02
+Table S2 Controls,13,C08,Uric acid (mg/dl),seed 42,1166,5.3,5.296402533873225,3.60e-03
+Table S2 Controls,14,C09,Uric acid (mg/dl),seed 42,1167,4.3,4.322403201282508,-2.24e-02
+Table S2 Controls,15,C10,Uric acid (mg/dl),seed 42,1168,2.8,2.8191576151505005,-1.92e-02
+Table S2 Controls,16,C11,Uric acid (mg/dl),seed 42,1169,3.7,3.661114399524738,3.89e-02
+Table S2 Controls,17,C12,Uric acid (mg/dl),seed 42,1170,4.7,4.650780755127227,4.92e-02
+Table S2 Controls,18,C13,Uric acid (mg/dl),seed 42,1171,5.7,5.74355853408227,-4.36e-02
+Table S2 Controls,19,C14,Uric acid (mg/dl),seed 42,1172,4.7,4.695440581050005,4.56e-03
+Table S2 Controls,20,C15,Uric acid (mg/dl),seed 42,1173,3.6,3.5794107431924793,2.06e-02
+Table S2 Controls,21,C16,Uric acid (mg/dl),seed 42,1174,4.7,4.702017109298834,-2.02e-03
+Table S2 Controls,22,C17,Uric acid (mg/dl),seed 42,1175,4.4,4.419956139147566,-2.00e-02
+Table S2 Controls,23,C18,Uric acid (mg/dl),seed 42,1176,5.1,5.13953618545343,-3.95e-02
+Table S2 Controls,24,C19,Uric acid (mg/dl),seed 42,1177,3.1,3.120941916480875,-2.09e-02
+Table S2 Controls,25,C20,Uric acid (mg/dl),seed 42,1178,5.1,5.083083707506084,1.69e-02
+Table S2 Controls,26,C21,Uric acid (mg/dl),seed 42,1179,4.4,4.4237997360283305,-2.38e-02
+Table S2 Controls,27,C22,Uric acid (mg/dl),seed 42,1180,5.7,5.688976011576983,1.10e-02
+Table S2 Controls,28,C23,Uric acid (mg/dl),seed 42,1181,3.8,3.825616498116058,-2.56e-02
+Table S2 Controls,29,C24,Uric acid (mg/dl),seed 42,1182,4.7,4.697865679401844,2.13e-03
+Table S2 Controls,30,C25,Uric acid (mg/dl),seed 42,1183,5.6,5.596084316530052,3.92e-03
+Table S2 Controls,31,C26,Uric acid (mg/dl),seed 42,1184,3.1,3.1075291839720376,-7.53e-03
+Table S2 Controls,32,C27,Uric acid (mg/dl),seed 42,1185,5.6,5.611685461709353,-1.17e-02
+Table S2 Controls,33,C28,Uric acid (mg/dl),seed 42,1186,4.9,4.86365716690244,3.63e-02
+Table S2 Controls,34,C29,Uric acid (mg/dl),seed 42,1187,3,3.0035111773155156,-3.51e-03
+Table S2 Controls,35,C30,Uric acid (mg/dl),seed 42,1188,3.7,3.702890700840449,-2.89e-03
+Table S2 Controls,36,C31,Uric acid (mg/dl),seed 42,1189,4.9,4.924516265935845,-2.45e-02
+Table S2 Controls,37,C32,Uric acid (mg/dl),seed 42,1190,3,3.0020518044063147,-2.05e-03
+Table S2 Controls,38,C33,Uric acid (mg/dl),seed 42,1191,4.5,4.54651138052882,-4.65e-02
+Table S2 Controls,39,C34,Uric acid (mg/dl),seed 42,1192,3.8,3.83764917085887,-3.76e-02
+Table S2 Controls,40,C35,Uric acid (mg/dl),seed 42,1193,4.7,4.662746553302432,3.73e-02
+Table S2 Controls,41,C36,Uric acid (mg/dl),seed 42,1194,2.9,2.9372261014375383,-3.72e-02
+Table S2 Controls,42,C37,Uric acid (mg/dl),seed 42,1195,5.4,5.414610418457128,-1.46e-02
+Table S2 Controls,43,C38,Uric acid (mg/dl),seed 42,1196,5.7,5.720466907532191,-2.05e-02
+Table S2 Controls,44,C39,Uric acid (mg/dl),seed 42,1197,5.7,5.706633565857074,-6.63e-03
+Table S2 Controls,45,C40,Uric acid (mg/dl),seed 42,1198,5,5.048955495228774,-4.90e-02
+Table S2 Controls,46,C41,Uric acid (mg/dl),seed 42,1199,3.2,3.1902587203918955,9.74e-03
+Table S2 Controls,47,C42,Uric acid (mg/dl),seed 42,1200,5.1,5.074789587787068,2.52e-02
+Table S2 Controls,48,C43,Uric acid (mg/dl),seed 42,1201,2.9,2.8737607493764044,2.62e-02
+Table S2 Controls,49,C44,Uric acid (mg/dl),seed 42,1202,2.9,2.8663706545869916,3.36e-02
+Table S2 Controls,50,C45,Uric acid (mg/dl),seed 42,1203,3.8,3.7708306574486237,2.92e-02
+Table S2 Controls,51,C46,Uric acid (mg/dl),seed 42,1204,4.3,4.265929571213997,3.41e-02
+Table S2 Controls,52,C47,Uric acid (mg/dl),seed 42,1205,5.1,5.11122225342338,-1.12e-02
+Table S2 Controls,53,C48,Uric acid (mg/dl),seed 42,1206,4.8,4.849886129819515,-4.99e-02
+Table S2 Controls,54,C49,Uric acid (mg/dl),seed 42,1207,4.1,4.137708119130245,-3.77e-02
+Table S2 Controls,55,C50,Uric acid (mg/dl),seed 42,1208,3.6,3.6208799988449973,-2.09e-02
+Table S2 Controls,56,C51,Uric acid (mg/dl),seed 42,1209,5.8,5.791373500473133,8.63e-03
+Table S2 Controls,57,C52,Uric acid (mg/dl),seed 42,1210,4.1,4.078543906707919,2.15e-02
+Table S2 Controls,6,C01,ALT (IU/l),seed 42,1220,33,32.918998369509026,8.10e-02
+Table S2 Controls,7,C02,ALT (IU/l),seed 42,1221,15,15.323273619179805,-3.23e-01
+Table S2 Controls,8,C03,ALT (IU/l),seed 42,1222,22,21.51136562293724,4.89e-01
+Table S2 Controls,9,C04,ALT (IU/l),seed 42,1223,33,32.75955024368717,2.40e-01
+Table S2 Controls,10,C05,ALT (IU/l),seed 42,1224,21,21.23400097237469,-2.34e-01
+Table S2 Controls,11,C06,ALT (IU/l),seed 42,1225,26,26.04757084860988,-4.76e-02
+Table S2 Controls,12,C07,ALT (IU/l),seed 42,1226,21,20.747076755181475,2.53e-01
+Table S2 Controls,13,C08,ALT (IU/l),seed 42,1227,18,18.03273445167074,-3.27e-02
+Table S2 Controls,14,C09,ALT (IU/l),seed 42,1228,34,33.64750825511622,3.52e-01
+Table S2 Controls,15,C10,ALT (IU/l),seed 42,1229,21,21.005348138930948,-5.35e-03
+Table S2 Controls,16,C11,ALT (IU/l),seed 42,1230,32,31.67018248094096,3.30e-01
+Table S2 Controls,17,C12,ALT (IU/l),seed 42,1231,17,17.059001329603895,-5.90e-02
+Table S2 Controls,18,C13,ALT (IU/l),seed 42,1232,17,16.68830348855183,3.12e-01
+Table S2 Controls,19,C14,ALT (IU/l),seed 42,1233,13,12.68494982345925,3.15e-01
+Table S2 Controls,20,C15,ALT (IU/l),seed 42,1234,26,26.33667015826947,-3.37e-01
+Table S2 Controls,21,C16,ALT (IU/l),seed 42,1235,20,20.107579561922744,-1.08e-01
+Table S2 Controls,22,C17,ALT (IU/l),seed 42,1236,31,31.015881496472016,-1.59e-02
+Table S2 Controls,23,C18,ALT (IU/l),seed 42,1237,22,22.410617947214256,-4.11e-01
+Table S2 Controls,24,C19,ALT (IU/l),seed 42,1238,33,33.30025541412388,-3.00e-01
+Table S2 Controls,25,C20,ALT (IU/l),seed 42,1239,16,16.081561345468664,-8.16e-02
+Table S2 Controls,26,C21,ALT (IU/l),seed 42,1240,31,31.109709695023437,-1.10e-01
+Table S2 Controls,27,C22,ALT (IU/l),seed 42,1241,29,29.08513076141832,-8.51e-02
+Table S2 Controls,28,C23,ALT (IU/l),seed 42,1242,29,28.960280582169144,3.97e-02
+Table S2 Controls,29,C24,ALT (IU/l),seed 42,1243,31,30.585231018571527,4.15e-01
+Table S2 Controls,30,C25,ALT (IU/l),seed 42,1244,29,28.742527800745975,2.57e-01
+Table S2 Controls,31,C26,ALT (IU/l),seed 42,1245,26,25.77684707589114,2.23e-01
+Table S2 Controls,32,C27,ALT (IU/l),seed 42,1246,15,14.887387309012526,1.13e-01
+Table S2 Controls,33,C28,ALT (IU/l),seed 42,1247,13,12.715575948807542,2.84e-01
+Table S2 Controls,34,C29,ALT (IU/l),seed 42,1248,32,32.25865265194511,-2.59e-01
+Table S2 Controls,35,C30,ALT (IU/l),seed 42,1249,26,25.56630691945624,4.34e-01
+Table S2 Controls,36,C31,ALT (IU/l),seed 42,1250,30,29.52382040147588,4.76e-01
+Table S2 Controls,37,C32,ALT (IU/l),seed 42,1251,23,22.593491733276103,4.07e-01
+Table S2 Controls,38,C33,ALT (IU/l),seed 42,1252,15,14.58078015717268,4.19e-01
+Table S2 Controls,39,C34,ALT (IU/l),seed 42,1253,15,14.75408742845611,2.46e-01
+Table S2 Controls,40,C35,ALT (IU/l),seed 42,1254,27,27.08243631903737,-8.24e-02
+Table S2 Controls,41,C36,ALT (IU/l),seed 42,1255,21,21.46672968778818,-4.67e-01
+Table S2 Controls,42,C37,ALT (IU/l),seed 42,1256,16,16.411543987407406,-4.12e-01
+Table S2 Controls,43,C38,ALT (IU/l),seed 42,1257,23,22.815080028311613,1.85e-01
+Table S2 Controls,44,C39,ALT (IU/l),seed 42,1258,13,13.41259661565295,-4.13e-01
+Table S2 Controls,45,C40,ALT (IU/l),seed 42,1259,25,24.803370842116774,1.97e-01
+Table S2 Controls,46,C41,ALT (IU/l),seed 42,1260,18,17.91785489757215,8.21e-02
+Table S2 Controls,47,C42,ALT (IU/l),seed 42,1261,30,29.54630021401814,4.54e-01
+Table S2 Controls,48,C43,ALT (IU/l),seed 42,1262,19,18.827963096318623,1.72e-01
+Table S2 Controls,49,C44,ALT (IU/l),seed 42,1263,22,22.014843279799628,-1.48e-02
+Table S2 Controls,50,C45,ALT (IU/l),seed 42,1264,12,12.255651877978213,-2.56e-01
+Table S2 Controls,51,C46,ALT (IU/l),seed 42,1265,14,13.593831531480296,4.06e-01
+Table S2 Controls,52,C47,ALT (IU/l),seed 42,1266,21,20.634858240947068,3.65e-01
+Table S2 Controls,53,C48,ALT (IU/l),seed 42,1267,23,22.558654363776718,4.41e-01
+Table S2 Controls,54,C49,ALT (IU/l),seed 42,1268,25,25.200452058624684,-2.00e-01
+Table S2 Controls,55,C50,ALT (IU/l),seed 42,1269,18,18.41657673160467,-4.17e-01
+Table S2 Controls,56,C51,ALT (IU/l),seed 42,1270,27,27.289601494783938,-2.90e-01
+Table S2 Controls,57,C52,ALT (IU/l),seed 42,1271,31,30.9226927381625,7.73e-02
+Table S2 Controls,6,C01,AST (IU/l),seed 42,1281,27,26.644369469793872,3.56e-01
+Table S2 Controls,7,C02,AST (IU/l),seed 42,1282,24,24.073676302764454,-7.37e-02
+Table S2 Controls,8,C03,AST (IU/l),seed 42,1283,14,14.175875253545305,-1.76e-01
+Table S2 Controls,9,C04,AST (IU/l),seed 42,1284,20,19.876303548391853,1.24e-01
+Table S2 Controls,10,C05,AST (IU/l),seed 42,1285,23,23.318809580924807,-3.19e-01
+Table S2 Controls,11,C06,AST (IU/l),seed 42,1286,16,15.581596984607,4.18e-01
+Table S2 Controls,12,C07,AST (IU/l),seed 42,1287,20,20.311284761765254,-3.11e-01
+Table S2 Controls,13,C08,AST (IU/l),seed 42,1288,15,14.597655958244598,4.02e-01
+Table S2 Controls,14,C09,AST (IU/l),seed 42,1289,15,15.414412948790373,-4.14e-01
+Table S2 Controls,15,C10,AST (IU/l),seed 42,1290,21,21.14461897162873,-1.45e-01
+Table S2 Controls,16,C11,AST (IU/l),seed 42,1291,16,16.388883572775086,-3.89e-01
+Table S2 Controls,17,C12,AST (IU/l),seed 42,1292,24,24.215735268708045,-2.16e-01
+Table S2 Controls,18,C13,AST (IU/l),seed 42,1293,26,26.41036944447078,-4.10e-01
+Table S2 Controls,19,C14,AST (IU/l),seed 42,1294,28,28.41056058396349,-4.11e-01
+Table S2 Controls,20,C15,AST (IU/l),seed 42,1295,18,17.60270439640658,3.97e-01
+Table S2 Controls,21,C16,AST (IU/l),seed 42,1296,17,17.014686480663254,-1.47e-02
+Table S2 Controls,22,C17,AST (IU/l),seed 42,1297,16,15.882221126019205,1.18e-01
+Table S2 Controls,23,C18,AST (IU/l),seed 42,1298,25,25.45574449178546,-4.56e-01
+Table S2 Controls,24,C19,AST (IU/l),seed 42,1299,27,26.71656307676422,2.83e-01
+Table S2 Controls,25,C20,AST (IU/l),seed 42,1300,15,14.568550606861557,4.31e-01
+Table S2 Controls,26,C21,AST (IU/l),seed 42,1301,31,30.85182043238642,1.48e-01
+Table S2 Controls,27,C22,AST (IU/l),seed 42,1302,15,14.935483105726503,6.45e-02
+Table S2 Controls,28,C23,AST (IU/l),seed 42,1303,24,23.743334035419267,2.57e-01
+Table S2 Controls,29,C24,AST (IU/l),seed 42,1304,27,26.763089350116495,2.37e-01
+Table S2 Controls,30,C25,AST (IU/l),seed 42,1305,30,29.67744422742954,3.23e-01
+Table S2 Controls,31,C26,AST (IU/l),seed 42,1306,27,26.8535647783837,1.46e-01
+Table S2 Controls,32,C27,AST (IU/l),seed 42,1307,28,28.431105495256254,-4.31e-01
+Table S2 Controls,33,C28,AST (IU/l),seed 42,1308,20,20.110103465770507,-1.10e-01
+Table S2 Controls,34,C29,AST (IU/l),seed 42,1309,29,28.66685204743722,3.33e-01
+Table S2 Controls,35,C30,AST (IU/l),seed 42,1310,15,15.442067234924153,-4.42e-01
+Table S2 Controls,36,C31,AST (IU/l),seed 42,1311,30,30.1066998090895,-1.07e-01
+Table S2 Controls,37,C32,AST (IU/l),seed 42,1312,24,23.85666277076725,1.43e-01
+Table S2 Controls,38,C33,AST (IU/l),seed 42,1313,29,28.711359859324887,2.89e-01
+Table S2 Controls,39,C34,AST (IU/l),seed 42,1314,22,22.141729121329405,-1.42e-01
+Table S2 Controls,40,C35,AST (IU/l),seed 42,1315,26,25.58439851353745,4.16e-01
+Table S2 Controls,41,C36,AST (IU/l),seed 42,1316,23,23.475247896850036,-4.75e-01
+Table S2 Controls,42,C37,AST (IU/l),seed 42,1317,27,27.168611391595974,-1.69e-01
+Table S2 Controls,43,C38,AST (IU/l),seed 42,1318,15,15.469339676550613,-4.69e-01
+Table S2 Controls,44,C39,AST (IU/l),seed 42,1319,15,15.086337511830148,-8.63e-02
+Table S2 Controls,45,C40,AST (IU/l),seed 42,1320,18,18.447858212182638,-4.48e-01
+Table S2 Controls,46,C41,AST (IU/l),seed 42,1321,17,16.871804242037392,1.28e-01
+Table S2 Controls,47,C42,AST (IU/l),seed 42,1322,30,29.692104198659628,3.08e-01
+Table S2 Controls,48,C43,AST (IU/l),seed 42,1323,18,17.945851772444797,5.41e-02
+Table S2 Controls,49,C44,AST (IU/l),seed 42,1324,32,31.565574604744363,4.34e-01
+Table S2 Controls,50,C45,AST (IU/l),seed 42,1325,20,20.064124251879925,-6.41e-02
+Table S2 Controls,51,C46,AST (IU/l),seed 42,1326,17,17.278122482396586,-2.78e-01
+Table S2 Controls,52,C47,AST (IU/l),seed 42,1327,28,28.214573128564624,-2.15e-01
+Table S2 Controls,53,C48,AST (IU/l),seed 42,1328,26,25.85673995901577,1.43e-01
+Table S2 Controls,54,C49,AST (IU/l),seed 42,1329,23,22.967522896156503,3.25e-02
+Table S2 Controls,55,C50,AST (IU/l),seed 42,1330,24,23.996543916877364,3.46e-03
+Table S2 Controls,56,C51,AST (IU/l),seed 42,1331,27,26.94563200890075,5.44e-02
+Table S2 Controls,57,C52,AST (IU/l),seed 42,1332,18,18.112185343963375,-1.12e-01
+Table S2 Controls,6,C01,TSH (µIU/ml),seed 42,1342,3.365,3.3652992678476554,-2.99e-04
+Table S2 Controls,7,C02,TSH (µIU/ml),seed 42,1343,2.9,2.899657930228816,3.42e-04
+Table S2 Controls,8,C03,TSH (µIU/ml),seed 42,1344,2.951,2.9509315199599375,6.85e-05
+Table S2 Controls,9,C04,TSH (µIU/ml),seed 42,1345,1.904,1.9041280036786485,-1.28e-04
+Table S2 Controls,10,C05,TSH (µIU/ml),seed 42,1346,1.642,1.6415854754049775,4.15e-04
+Table S2 Controls,11,C06,TSH (µIU/ml),seed 42,1347,1.724,1.7244279178491888,-4.28e-04
+Table S2 Controls,12,C07,TSH (µIU/ml),seed 42,1348,3.759,3.759243560328991,-2.44e-04
+Table S2 Controls,13,C08,TSH (µIU/ml),seed 42,1349,0.632,0.6323603316611922,-3.60e-04
+Table S2 Controls,14,C09,TSH (µIU/ml),seed 42,1350,3.361,3.3612039372040803,-2.04e-04
+Table S2 Controls,15,C10,TSH (µIU/ml),seed 42,1351,2.41,2.4096288482888983,3.71e-04
+Table S2 Controls,16,C11,TSH (µIU/ml),seed 42,1352,1.947,1.9474308833256484,-4.31e-04
+Table S2 Controls,17,C12,TSH (µIU/ml),seed 42,1353,2.893,2.89335027936995,-3.50e-04
+Table S2 Controls,18,C13,TSH (µIU/ml),seed 42,1354,2.106,2.1060075067015194,-7.51e-06
+Table S2 Controls,19,C14,TSH (µIU/ml),seed 42,1355,3.382,3.3822966856694796,-2.97e-04
+Table S2 Controls,20,C15,TSH (µIU/ml),seed 42,1356,3.472,3.4723161512371528,-3.16e-04
+Table S2 Controls,21,C16,TSH (µIU/ml),seed 42,1357,1.892,1.8916790586824028,3.21e-04
+Table S2 Controls,22,C17,TSH (µIU/ml),seed 42,1358,1.414,1.41353173087567,4.68e-04
+Table S2 Controls,23,C18,TSH (µIU/ml),seed 42,1359,2.455,2.4547560843580953,2.44e-04
+Table S2 Controls,24,C19,TSH (µIU/ml),seed 42,1360,3.511,3.51079904053508,2.01e-04
+Table S2 Controls,25,C20,TSH (µIU/ml),seed 42,1361,1.195,1.1951852237186995,-1.85e-04
+Table S2 Controls,26,C21,TSH (µIU/ml),seed 42,1362,2.556,2.5557897257594933,2.10e-04
+Table S2 Controls,27,C22,TSH (µIU/ml),seed 42,1363,2.584,2.5841487263053176,-1.49e-04
+Table S2 Controls,28,C23,TSH (µIU/ml),seed 42,1364,2.919,2.9192729739704273,-2.73e-04
+Table S2 Controls,29,C24,TSH (µIU/ml),seed 42,1365,0.934,0.9341733609199574,-1.73e-04
+Table S2 Controls,30,C25,TSH (µIU/ml),seed 42,1366,2.862,2.862222383450892,-2.22e-04
+Table S2 Controls,31,C26,TSH (µIU/ml),seed 42,1367,3.5,3.499807318196615,1.93e-04
+Table S2 Controls,32,C27,TSH (µIU/ml),seed 42,1368,1.093,1.0929542592717985,4.57e-05
+Table S2 Controls,33,C28,TSH (µIU/ml),seed 42,1369,1.284,1.2838929722487962,1.07e-04
+Table S2 Controls,34,C29,TSH (µIU/ml),seed 42,1370,3.706,3.7056038103374105,3.96e-04
+Table S2 Controls,35,C30,TSH (µIU/ml),seed 42,1371,1.097,1.0972239439413163,-2.24e-04
+Table S2 Controls,36,C31,TSH (µIU/ml),seed 42,1372,3.319,3.319470808119611,-4.71e-04
+Table S2 Controls,37,C32,TSH (µIU/ml),seed 42,1373,2.125,2.1245169262785146,4.83e-04
+Table S2 Controls,38,C33,TSH (µIU/ml),seed 42,1374,1.316,1.3158625455304842,1.37e-04
+Table S2 Controls,39,C34,TSH (µIU/ml),seed 42,1375,3.373,3.3734746741992874,-4.75e-04
+Table S2 Controls,40,C35,TSH (µIU/ml),seed 42,1376,1.97,1.969507341508796,4.93e-04
+Table S2 Controls,41,C36,TSH (µIU/ml),seed 42,1377,2.199,2.1988972679679772,1.03e-04
+Table S2 Controls,42,C37,TSH (µIU/ml),seed 42,1378,1.685,1.6854701190192267,-4.70e-04
+Table S2 Controls,43,C38,TSH (µIU/ml),seed 42,1379,2.457,2.4567378097352606,2.62e-04
+Table S2 Controls,44,C39,TSH (µIU/ml),seed 42,1380,1.04,1.0396287795305752,3.71e-04
+Table S2 Controls,45,C40,TSH (µIU/ml),seed 42,1381,1.791,1.7905690709508102,4.31e-04
+Table S2 Controls,46,C41,TSH (µIU/ml),seed 42,1382,3.699,3.6990606637064487,-6.07e-05
+Table S2 Controls,47,C42,TSH (µIU/ml),seed 42,1383,1.352,1.3518403279137208,1.60e-04
+Table S2 Controls,48,C43,TSH (µIU/ml),seed 42,1384,2.667,2.6672309929862643,-2.31e-04
+Table S2 Controls,49,C44,TSH (µIU/ml),seed 42,1385,1.573,1.573127211941493,-1.27e-04
+Table S2 Controls,50,C45,TSH (µIU/ml),seed 42,1386,3.052,3.052461314765782,-4.61e-04
+Table S2 Controls,51,C46,TSH (µIU/ml),seed 42,1387,0.932,0.9318830803705545,1.17e-04
+Table S2 Controls,52,C47,TSH (µIU/ml),seed 42,1388,3.7,3.7004094487591974,-4.09e-04
+Table S2 Controls,53,C48,TSH (µIU/ml),seed 42,1389,1.998,1.9975054865660093,4.95e-04
+Table S2 Controls,54,C49,TSH (µIU/ml),seed 42,1390,1.279,1.278966529043331,3.35e-05
+Table S2 Controls,55,C50,TSH (µIU/ml),seed 42,1391,0.743,0.7425392661890418,4.61e-04
+Table S2 Controls,56,C51,TSH (µIU/ml),seed 42,1392,1.06,1.0602010867888843,-2.01e-04
+Table S2 Controls,57,C52,TSH (µIU/ml),seed 42,1393,2.215,2.215254030234858,-2.54e-04
+Table S2 Controls,6,C01,FT3 (pg/ml),seed 42,1403,3.53,3.525523627118153,4.48e-03
+Table S2 Controls,7,C02,FT3 (pg/ml),seed 42,1404,3.39,3.394848149719249,-4.85e-03
+Table S2 Controls,8,C03,FT3 (pg/ml),seed 42,1405,3.05,3.0543355763496653,-4.34e-03
+Table S2 Controls,9,C04,FT3 (pg/ml),seed 42,1406,3.72,3.719506808144555,4.93e-04
+Table S2 Controls,10,C05,FT3 (pg/ml),seed 42,1407,3.65,3.650206275310096,-2.06e-04
+Table S2 Controls,11,C06,FT3 (pg/ml),seed 42,1408,3.25,3.253637855914154,-3.64e-03
+Table S2 Controls,12,C07,FT3 (pg/ml),seed 42,1409,3.76,3.762888304923866,-2.89e-03
+Table S2 Controls,13,C08,FT3 (pg/ml),seed 42,1410,2.57,2.570514178066183,-5.14e-04
+Table S2 Controls,14,C09,FT3 (pg/ml),seed 42,1411,2.4,2.4014553149159106,-1.46e-03
+Table S2 Controls,15,C10,FT3 (pg/ml),seed 42,1412,2.69,2.6855493007305817,4.45e-03
+Table S2 Controls,16,C11,FT3 (pg/ml),seed 42,1413,2.3,2.3027563409607668,-2.76e-03
+Table S2 Controls,17,C12,FT3 (pg/ml),seed 42,1414,3.16,3.156105150401858,3.89e-03
+Table S2 Controls,18,C13,FT3 (pg/ml),seed 42,1415,3.89,3.8858902461309306,4.11e-03
+Table S2 Controls,19,C14,FT3 (pg/ml),seed 42,1416,2.27,2.2708183732033174,-8.18e-04
+Table S2 Controls,20,C15,FT3 (pg/ml),seed 42,1417,2.42,2.4197978452180484,2.02e-04
+Table S2 Controls,21,C16,FT3 (pg/ml),seed 42,1418,3.01,3.013958250910184,-3.96e-03
+Table S2 Controls,22,C17,FT3 (pg/ml),seed 42,1419,3.88,3.8809750315502294,-9.75e-04
+Table S2 Controls,23,C18,FT3 (pg/ml),seed 42,1420,2.77,2.769080988958151,9.19e-04
+Table S2 Controls,24,C19,FT3 (pg/ml),seed 42,1421,3.11,3.1130226556391065,-3.02e-03
+Table S2 Controls,25,C20,FT3 (pg/ml),seed 42,1422,2.27,2.274831146290706,-4.83e-03
+Table S2 Controls,26,C21,FT3 (pg/ml),seed 42,1423,2.47,2.46701776173176,2.98e-03
+Table S2 Controls,27,C22,FT3 (pg/ml),seed 42,1424,3.98,3.9759342213259243,4.07e-03
+Table S2 Controls,28,C23,FT3 (pg/ml),seed 42,1425,3.94,3.937213653584882,2.79e-03
+Table S2 Controls,29,C24,FT3 (pg/ml),seed 42,1426,2.21,2.2088919656819375,1.11e-03
+Table S2 Controls,30,C25,FT3 (pg/ml),seed 42,1427,3.91,3.9132612137618303,-3.26e-03
+Table S2 Controls,31,C26,FT3 (pg/ml),seed 42,1428,3.35,3.350415888067901,-4.16e-04
+Table S2 Controls,32,C27,FT3 (pg/ml),seed 42,1429,3.76,3.7622529301360403,-2.25e-03
+Table S2 Controls,33,C28,FT3 (pg/ml),seed 42,1430,3.02,3.0185317401409466,1.47e-03
+Table S2 Controls,34,C29,FT3 (pg/ml),seed 42,1431,3.13,3.1280728514426506,1.93e-03
+Table S2 Controls,35,C30,FT3 (pg/ml),seed 42,1432,3.08,3.0799238444624564,7.62e-05
+Table S2 Controls,36,C31,FT3 (pg/ml),seed 42,1433,3.4,3.400355663582988,-3.56e-04
+Table S2 Controls,37,C32,FT3 (pg/ml),seed 42,1434,2.45,2.4513722585613635,-1.37e-03
+Table S2 Controls,38,C33,FT3 (pg/ml),seed 42,1435,2.25,2.2539524617708206,-3.95e-03
+Table S2 Controls,39,C34,FT3 (pg/ml),seed 42,1436,2.75,2.754273894864144,-4.27e-03
+Table S2 Controls,40,C35,FT3 (pg/ml),seed 42,1437,3.47,3.468425372925964,1.57e-03
+Table S2 Controls,41,C36,FT3 (pg/ml),seed 42,1438,2.56,2.5633362138213074,-3.34e-03
+Table S2 Controls,42,C37,FT3 (pg/ml),seed 42,1439,3.41,3.4121783799848515,-2.18e-03
+Table S2 Controls,43,C38,FT3 (pg/ml),seed 42,1440,3.95,3.9458416829930867,4.16e-03
+Table S2 Controls,44,C39,FT3 (pg/ml),seed 42,1441,2.37,2.3690212884209534,9.79e-04
+Table S2 Controls,45,C40,FT3 (pg/ml),seed 42,1442,3.41,3.4106838128052273,-6.84e-04
+Table S2 Controls,46,C41,FT3 (pg/ml),seed 42,1443,3,2.998750394748228,1.25e-03
+Table S2 Controls,47,C42,FT3 (pg/ml),seed 42,1444,3.76,3.76265605787951,-2.66e-03
+Table S2 Controls,48,C43,FT3 (pg/ml),seed 42,1445,2.52,2.5188696210052948,1.13e-03
+Table S2 Controls,49,C44,FT3 (pg/ml),seed 42,1446,3.45,3.446726714007096,3.27e-03
+Table S2 Controls,50,C45,FT3 (pg/ml),seed 42,1447,3.71,3.7086075213665985,1.39e-03
+Table S2 Controls,51,C46,FT3 (pg/ml),seed 42,1448,3.9,3.900305595053242,-3.06e-04
+Table S2 Controls,52,C47,FT3 (pg/ml),seed 42,1449,3.43,3.429846450921363,1.54e-04
+Table S2 Controls,53,C48,FT3 (pg/ml),seed 42,1450,3.09,3.0949145752151694,-4.91e-03
+Table S2 Controls,54,C49,FT3 (pg/ml),seed 42,1451,3.31,3.312125032362185,-2.13e-03
+Table S2 Controls,55,C50,FT3 (pg/ml),seed 42,1452,3.76,3.764028972061693,-4.03e-03
+Table S2 Controls,56,C51,FT3 (pg/ml),seed 42,1453,3.23,3.2270975439498937,2.90e-03
+Table S2 Controls,57,C52,FT3 (pg/ml),seed 42,1454,2.25,2.2546967074543067,-4.70e-03
+Table S2 Controls,6,C01,FT4 (ng/dl),seed 42,1464,1.55,1.5496482354623997,3.52e-04
+Table S2 Controls,7,C02,FT4 (ng/dl),seed 42,1465,0.98,0.9789272233163335,1.07e-03
+Table S2 Controls,8,C03,FT4 (ng/dl),seed 42,1466,1.54,1.5363045105327902,3.70e-03
+Table S2 Controls,9,C04,FT4 (ng/dl),seed 42,1467,1.19,1.1941447764337223,-4.14e-03
+Table S2 Controls,10,C05,FT4 (ng/dl),seed 42,1468,1.47,1.4724520702023556,-2.45e-03
+Table S2 Controls,11,C06,FT4 (ng/dl),seed 42,1469,1.42,1.419431290434964,5.69e-04
+Table S2 Controls,12,C07,FT4 (ng/dl),seed 42,1470,1.29,1.2902097565920005,-2.10e-04
+Table S2 Controls,13,C08,FT4 (ng/dl),seed 42,1471,1.39,1.3930695255507959,-3.07e-03
+Table S2 Controls,14,C09,FT4 (ng/dl),seed 42,1472,1.48,1.4771093367808086,2.89e-03
+Table S2 Controls,15,C10,FT4 (ng/dl),seed 42,1473,1.19,1.1924841929906198,-2.48e-03
+Table S2 Controls,16,C11,FT4 (ng/dl),seed 42,1474,1.15,1.1462198969379431,3.78e-03
+Table S2 Controls,17,C12,FT4 (ng/dl),seed 42,1475,1.35,1.3505560313381508,-5.56e-04
+Table S2 Controls,18,C13,FT4 (ng/dl),seed 42,1476,1.43,1.434707565164755,-4.71e-03
+Table S2 Controls,19,C14,FT4 (ng/dl),seed 42,1477,1.41,1.4073710808659694,2.63e-03
+Table S2 Controls,20,C15,FT4 (ng/dl),seed 42,1478,1.43,1.4286881893151806,1.31e-03
+Table S2 Controls,21,C16,FT4 (ng/dl),seed 42,1479,1.21,1.2113499888877597,-1.35e-03
+Table S2 Controls,22,C17,FT4 (ng/dl),seed 42,1480,1.44,1.4407005297050128,-7.01e-04
+Table S2 Controls,23,C18,FT4 (ng/dl),seed 42,1481,1.02,1.022125433222365,-2.13e-03
+Table S2 Controls,24,C19,FT4 (ng/dl),seed 42,1482,1.28,1.2766934587765097,3.31e-03
+Table S2 Controls,25,C20,FT4 (ng/dl),seed 42,1483,0.95,0.9534551962988729,-3.46e-03
+Table S2 Controls,26,C21,FT4 (ng/dl),seed 42,1484,1.14,1.144751497940162,-4.75e-03
+Table S2 Controls,27,C22,FT4 (ng/dl),seed 42,1485,1.17,1.1698769209228388,1.23e-04
+Table S2 Controls,28,C23,FT4 (ng/dl),seed 42,1486,1.19,1.187703614965553,2.30e-03
+Table S2 Controls,29,C24,FT4 (ng/dl),seed 42,1487,1.37,1.3672803240139173,2.72e-03
+Table S2 Controls,30,C25,FT4 (ng/dl),seed 42,1488,1.18,1.1831348607622074,-3.13e-03
+Table S2 Controls,31,C26,FT4 (ng/dl),seed 42,1489,1.22,1.2192161735735183,7.84e-04
+Table S2 Controls,32,C27,FT4 (ng/dl),seed 42,1490,1.09,1.0925264785245965,-2.53e-03
+Table S2 Controls,33,C28,FT4 (ng/dl),seed 42,1491,1.17,1.173951074977604,-3.95e-03
+Table S2 Controls,34,C29,FT4 (ng/dl),seed 42,1492,1.09,1.0863617763578908,3.64e-03
+Table S2 Controls,35,C30,FT4 (ng/dl),seed 42,1493,0.99,0.9939175542610661,-3.92e-03
+Table S2 Controls,36,C31,FT4 (ng/dl),seed 42,1494,1.31,1.3120691560288267,-2.07e-03
+Table S2 Controls,37,C32,FT4 (ng/dl),seed 42,1495,1.35,1.3509276791330098,-9.28e-04
+Table S2 Controls,38,C33,FT4 (ng/dl),seed 42,1496,1.32,1.3216942076057687,-1.69e-03
+Table S2 Controls,39,C34,FT4 (ng/dl),seed 42,1497,1.23,1.2280964262803433,1.90e-03
+Table S2 Controls,40,C35,FT4 (ng/dl),seed 42,1498,1.18,1.1778714681075377,2.13e-03
+Table S2 Controls,41,C36,FT4 (ng/dl),seed 42,1499,1.47,1.468000189743095,2.00e-03
+Table S2 Controls,42,C37,FT4 (ng/dl),seed 42,1500,1.26,1.2614490710817308,-1.45e-03
+Table S2 Controls,43,C38,FT4 (ng/dl),seed 42,1501,1.24,1.2375091265778386,2.49e-03
+Table S2 Controls,44,C39,FT4 (ng/dl),seed 42,1502,0.97,0.9653852394838613,4.61e-03
+Table S2 Controls,45,C40,FT4 (ng/dl),seed 42,1503,1.15,1.1547486965756937,-4.75e-03
+Table S2 Controls,46,C41,FT4 (ng/dl),seed 42,1504,1.18,1.1781173712715143,1.88e-03
+Table S2 Controls,47,C42,FT4 (ng/dl),seed 42,1505,1.19,1.1892936685381401,7.06e-04
+Table S2 Controls,48,C43,FT4 (ng/dl),seed 42,1506,1.3,1.2981034215363993,1.90e-03
+Table S2 Controls,49,C44,FT4 (ng/dl),seed 42,1507,1.27,1.2701615280361271,-1.62e-04
+Table S2 Controls,50,C45,FT4 (ng/dl),seed 42,1508,1.31,1.3147430556760666,-4.74e-03
+Table S2 Controls,51,C46,FT4 (ng/dl),seed 42,1509,1.41,1.408929956925277,1.07e-03
+Table S2 Controls,52,C47,FT4 (ng/dl),seed 42,1510,1.44,1.437791443229656,2.21e-03
+Table S2 Controls,53,C48,FT4 (ng/dl),seed 42,1511,1.38,1.3808738457358967,-8.74e-04
+Table S2 Controls,54,C49,FT4 (ng/dl),seed 42,1512,1.52,1.5233142175729606,-3.31e-03
+Table S2 Controls,55,C50,FT4 (ng/dl),seed 42,1513,0.96,0.960939549605817,-9.40e-04
+Table S2 Controls,56,C51,FT4 (ng/dl),seed 42,1514,1.07,1.0674667914101277,2.53e-03
+Table S2 Controls,57,C52,FT4 (ng/dl),seed 42,1515,0.95,0.9545377249868853,-4.54e-03
+Table S2 Controls,6,C01,Total cholesterol (mg/dl),seed 42,1525,169,168.98717987021777,1.28e-02
+Table S2 Controls,7,C02,Total cholesterol (mg/dl),seed 42,1526,170,169.9705515686673,2.94e-02
+Table S2 Controls,8,C03,Total cholesterol (mg/dl),seed 42,1527,171,170.75514877242003,2.45e-01
+Table S2 Controls,9,C04,Total cholesterol (mg/dl),seed 42,1528,188,188.10590642414323,-1.06e-01
+Table S2 Controls,10,C05,Total cholesterol (mg/dl),seed 42,1529,179,178.8706446836339,1.29e-01
+Table S2 Controls,11,C06,Total cholesterol (mg/dl),seed 42,1530,171,170.89576947046012,1.04e-01
+Table S2 Controls,12,C07,Total cholesterol (mg/dl),seed 42,1531,181,181.36168241588214,-3.62e-01
+Table S2 Controls,13,C08,Total cholesterol (mg/dl),seed 42,1532,185,185.06527359781177,-6.53e-02
+Table S2 Controls,14,C09,Total cholesterol (mg/dl),seed 42,1533,170,169.54184002567368,4.58e-01
+Table S2 Controls,15,C10,Total cholesterol (mg/dl),seed 42,1534,174,174.4742185533873,-4.74e-01
+Table S2 Controls,16,C11,Total cholesterol (mg/dl),seed 42,1535,164,164.26601326679315,-2.66e-01
+Table S2 Controls,17,C12,Total cholesterol (mg/dl),seed 42,1536,166,166.34022723371382,-3.40e-01
+Table S2 Controls,18,C13,Total cholesterol (mg/dl),seed 42,1537,184,183.8391248887744,1.61e-01
+Table S2 Controls,19,C14,Total cholesterol (mg/dl),seed 42,1538,166,166.35034216934693,-3.50e-01
+Table S2 Controls,20,C15,Total cholesterol (mg/dl),seed 42,1539,178,178.3807184283471,-3.81e-01
+Table S2 Controls,21,C16,Total cholesterol (mg/dl),seed 42,1540,185,184.81661916028514,1.83e-01
+Table S2 Controls,22,C17,Total cholesterol (mg/dl),seed 42,1541,164,163.74069230831603,2.59e-01
+Table S2 Controls,23,C18,Total cholesterol (mg/dl),seed 42,1542,180,179.85592768701162,1.44e-01
+Table S2 Controls,24,C19,Total cholesterol (mg/dl),seed 42,1543,169,168.97969742954774,2.03e-02
+Table S2 Controls,25,C20,Total cholesterol (mg/dl),seed 42,1544,194,193.7024406333153,2.98e-01
+Table S2 Controls,26,C21,Total cholesterol (mg/dl),seed 42,1545,177,176.92409763519737,7.59e-02
+Table S2 Controls,27,C22,Total cholesterol (mg/dl),seed 42,1546,188,188.20973924213052,-2.10e-01
+Table S2 Controls,28,C23,Total cholesterol (mg/dl),seed 42,1547,179,179.25792897546916,-2.58e-01
+Table S2 Controls,29,C24,Total cholesterol (mg/dl),seed 42,1548,162,161.51943864991867,4.81e-01
+Table S2 Controls,30,C25,Total cholesterol (mg/dl),seed 42,1549,182,182.1602981457908,-1.60e-01
+Table S2 Controls,31,C26,Total cholesterol (mg/dl),seed 42,1550,193,193.29911697723298,-2.99e-01
+Table S2 Controls,32,C27,Total cholesterol (mg/dl),seed 42,1551,181,181.0564137051216,-5.64e-02
+Table S2 Controls,33,C28,Total cholesterol (mg/dl),seed 42,1552,189,188.67161007993766,3.28e-01
+Table S2 Controls,34,C29,Total cholesterol (mg/dl),seed 42,1553,191,190.94722621719427,5.28e-02
+Table S2 Controls,35,C30,Total cholesterol (mg/dl),seed 42,1554,168,167.98279201821265,1.72e-02
+Table S2 Controls,36,C31,Total cholesterol (mg/dl),seed 42,1555,167,167.42156939678793,-4.22e-01
+Table S2 Controls,37,C32,Total cholesterol (mg/dl),seed 42,1556,181,181.3843346097847,-3.84e-01
+Table S2 Controls,38,C33,Total cholesterol (mg/dl),seed 42,1557,174,174.38599644323466,-3.86e-01
+Table S2 Controls,39,C34,Total cholesterol (mg/dl),seed 42,1558,189,189.3951456003352,-3.95e-01
+Table S2 Controls,40,C35,Total cholesterol (mg/dl),seed 42,1559,192,191.50080931893038,4.99e-01
+Table S2 Controls,41,C36,Total cholesterol (mg/dl),seed 42,1560,172,172.36974827559513,-3.70e-01
+Table S2 Controls,42,C37,Total cholesterol (mg/dl),seed 42,1561,168,168.29046956410687,-2.90e-01
+Table S2 Controls,43,C38,Total cholesterol (mg/dl),seed 42,1562,187,187.31839303353516,-3.18e-01
+Table S2 Controls,44,C39,Total cholesterol (mg/dl),seed 42,1563,170,169.61821124418475,3.82e-01
+Table S2 Controls,45,C40,Total cholesterol (mg/dl),seed 42,1564,189,188.79150114797875,2.08e-01
+Table S2 Controls,46,C41,Total cholesterol (mg/dl),seed 42,1565,175,174.8308388777067,1.69e-01
+Table S2 Controls,47,C42,Total cholesterol (mg/dl),seed 42,1566,183,183.36424647520147,-3.64e-01
+Table S2 Controls,48,C43,Total cholesterol (mg/dl),seed 42,1567,163,163.3437359842134,-3.44e-01
+Table S2 Controls,49,C44,Total cholesterol (mg/dl),seed 42,1568,182,181.83507636368006,1.65e-01
+Table S2 Controls,50,C45,Total cholesterol (mg/dl),seed 42,1569,176,175.811868755803,1.88e-01
+Table S2 Controls,51,C46,Total cholesterol (mg/dl),seed 42,1570,181,180.53129621114158,4.69e-01
+Table S2 Controls,52,C47,Total cholesterol (mg/dl),seed 42,1571,166,165.88049727107023,1.20e-01
+Table S2 Controls,53,C48,Total cholesterol (mg/dl),seed 42,1572,186,185.79058107304638,2.09e-01
+Table S2 Controls,54,C49,Total cholesterol (mg/dl),seed 42,1573,190,190.197897714013,-1.98e-01
+Table S2 Controls,55,C50,Total cholesterol (mg/dl),seed 42,1574,168,167.58589300317715,4.14e-01
+Table S2 Controls,56,C51,Total cholesterol (mg/dl),seed 42,1575,163,163.35000944320566,-3.50e-01
+Table S2 Controls,57,C52,Total cholesterol (mg/dl),seed 42,1576,161,160.82735051162177,1.73e-01
+Table S2 Controls,6,C01,LDL (mg/dl),seed 42,1586,99,99.19607126999894,-1.96e-01
+Table S2 Controls,7,C02,LDL (mg/dl),seed 42,1587,87,86.98138826038027,1.86e-02
+Table S2 Controls,8,C03,LDL (mg/dl),seed 42,1588,88,87.98438382687581,1.56e-02
+Table S2 Controls,9,C04,LDL (mg/dl),seed 42,1589,100,100.1391061576434,-1.39e-01
+Table S2 Controls,10,C05,LDL (mg/dl),seed 42,1590,99,99.08231835562353,-8.23e-02
+Table S2 Controls,11,C06,LDL (mg/dl),seed 42,1591,112,111.63275173549191,3.67e-01
+Table S2 Controls,12,C07,LDL (mg/dl),seed 42,1592,75,75.39256015707326,-3.93e-01
+Table S2 Controls,13,C08,LDL (mg/dl),seed 42,1593,74,74.37260527413498,-3.73e-01
+Table S2 Controls,14,C09,LDL (mg/dl),seed 42,1594,100,100.42223031940713,-4.22e-01
+Table S2 Controls,15,C10,LDL (mg/dl),seed 42,1595,94,94.29225051426918,-2.92e-01
+Table S2 Controls,16,C11,LDL (mg/dl),seed 42,1596,82,81.51474799551184,4.85e-01
+Table S2 Controls,17,C12,LDL (mg/dl),seed 42,1597,73,73.33561349753744,-3.36e-01
+Table S2 Controls,18,C13,LDL (mg/dl),seed 42,1598,74,73.59764648305008,4.02e-01
+Table S2 Controls,19,C14,LDL (mg/dl),seed 42,1599,108,107.55601673589297,4.44e-01
+Table S2 Controls,20,C15,LDL (mg/dl),seed 42,1600,78,78.0584276381872,-5.84e-02
+Table S2 Controls,21,C16,LDL (mg/dl),seed 42,1601,84,83.58160560885187,4.18e-01
+Table S2 Controls,22,C17,LDL (mg/dl),seed 42,1602,80,79.5195688935335,4.80e-01
+Table S2 Controls,23,C18,LDL (mg/dl),seed 42,1603,85,84.90984484494136,9.02e-02
+Table S2 Controls,24,C19,LDL (mg/dl),seed 42,1604,73,72.91580139533592,8.42e-02
+Table S2 Controls,25,C20,LDL (mg/dl),seed 42,1605,92,91.80051121814736,1.99e-01
+Table S2 Controls,26,C21,LDL (mg/dl),seed 42,1606,73,72.83972767087303,1.60e-01
+Table S2 Controls,27,C22,LDL (mg/dl),seed 42,1607,104,103.61497332853918,3.85e-01
+Table S2 Controls,28,C23,LDL (mg/dl),seed 42,1608,80,79.81590744023819,1.84e-01
+Table S2 Controls,29,C24,LDL (mg/dl),seed 42,1609,93,92.68050041338944,3.19e-01
+Table S2 Controls,30,C25,LDL (mg/dl),seed 42,1610,107,106.96332167758125,3.67e-02
+Table S2 Controls,31,C26,LDL (mg/dl),seed 42,1611,97,97.33684949998215,-3.37e-01
+Table S2 Controls,32,C27,LDL (mg/dl),seed 42,1612,92,92.38422703515609,-3.84e-01
+Table S2 Controls,33,C28,LDL (mg/dl),seed 42,1613,84,83.62201763084578,3.78e-01
+Table S2 Controls,34,C29,LDL (mg/dl),seed 42,1614,84,83.98608034844432,1.39e-02
+Table S2 Controls,35,C30,LDL (mg/dl),seed 42,1615,98,98.11845211832399,-1.18e-01
+Table S2 Controls,36,C31,LDL (mg/dl),seed 42,1616,112,111.75385317128904,2.46e-01
+Table S2 Controls,37,C32,LDL (mg/dl),seed 42,1617,98,97.79724597367391,2.03e-01
+Table S2 Controls,38,C33,LDL (mg/dl),seed 42,1618,93,93.42690352954105,-4.27e-01
+Table S2 Controls,39,C34,LDL (mg/dl),seed 42,1619,101,100.68732143004834,3.13e-01
+Table S2 Controls,40,C35,LDL (mg/dl),seed 42,1620,90,89.53863571591616,4.61e-01
+Table S2 Controls,41,C36,LDL (mg/dl),seed 42,1621,73,72.52597838923298,4.74e-01
+Table S2 Controls,42,C37,LDL (mg/dl),seed 42,1622,94,93.61646626687221,3.84e-01
+Table S2 Controls,43,C38,LDL (mg/dl),seed 42,1623,110,110.22026194922597,-2.20e-01
+Table S2 Controls,44,C39,LDL (mg/dl),seed 42,1624,77,77.3627235790217,-3.63e-01
+Table S2 Controls,45,C40,LDL (mg/dl),seed 42,1625,99,98.98020541446796,1.98e-02
+Table S2 Controls,46,C41,LDL (mg/dl),seed 42,1626,78,78.43921492368037,-4.39e-01
+Table S2 Controls,47,C42,LDL (mg/dl),seed 42,1627,93,92.50476274786942,4.95e-01
+Table S2 Controls,48,C43,LDL (mg/dl),seed 42,1628,74,74.06041088516223,-6.04e-02
+Table S2 Controls,49,C44,LDL (mg/dl),seed 42,1629,89,88.91557932284377,8.44e-02
+Table S2 Controls,50,C45,LDL (mg/dl),seed 42,1630,102,101.75885981360034,2.41e-01
+Table S2 Controls,51,C46,LDL (mg/dl),seed 42,1631,85,84.59800401803724,4.02e-01
+Table S2 Controls,52,C47,LDL (mg/dl),seed 42,1632,98,97.92629242846316,7.37e-02
+Table S2 Controls,53,C48,LDL (mg/dl),seed 42,1633,103,103.40889835316862,-4.09e-01
+Table S2 Controls,54,C49,LDL (mg/dl),seed 42,1634,109,108.94146841813702,5.85e-02
+Table S2 Controls,55,C50,LDL (mg/dl),seed 42,1635,80,79.85496743792905,1.45e-01
+Table S2 Controls,56,C51,LDL (mg/dl),seed 42,1636,87,86.77126846399094,2.29e-01
+Table S2 Controls,57,C52,LDL (mg/dl),seed 42,1637,76,76.40147255987753,-4.01e-01
+Table S2 Controls,6,C01,TG (mg/dl),seed 42,1647,122,121.95507226893963,4.49e-02
+Table S2 Controls,7,C02,TG (mg/dl),seed 42,1648,119,118.65210657527894,3.48e-01
+Table S2 Controls,8,C03,TG (mg/dl),seed 42,1649,113,113.15585233072323,-1.56e-01
+Table S2 Controls,9,C04,TG (mg/dl),seed 42,1650,63,62.712028539357156,2.88e-01
+Table S2 Controls,10,C05,TG (mg/dl),seed 42,1651,83,82.73462669589965,2.65e-01
+Table S2 Controls,11,C06,TG (mg/dl),seed 42,1652,80,79.73344274331322,2.67e-01
+Table S2 Controls,12,C07,TG (mg/dl),seed 42,1653,87,87.01023056036394,-1.02e-02
+Table S2 Controls,13,C08,TG (mg/dl),seed 42,1654,67,66.5732060072879,4.27e-01
+Table S2 Controls,14,C09,TG (mg/dl),seed 42,1655,130,130.2718367273297,-2.72e-01
+Table S2 Controls,15,C10,TG (mg/dl),seed 42,1656,102,101.53516805342822,4.65e-01
+Table S2 Controls,16,C11,TG (mg/dl),seed 42,1657,83,82.91432329935176,8.57e-02
+Table S2 Controls,17,C12,TG (mg/dl),seed 42,1658,90,89.77361378057125,2.26e-01
+Table S2 Controls,18,C13,TG (mg/dl),seed 42,1659,94,93.54019053786267,4.60e-01
+Table S2 Controls,19,C14,TG (mg/dl),seed 42,1660,105,105.04457500204629,-4.46e-02
+Table S2 Controls,20,C15,TG (mg/dl),seed 42,1661,99,98.67595707723734,3.24e-01
+Table S2 Controls,21,C16,TG (mg/dl),seed 42,1662,129,128.9543979910813,4.56e-02
+Table S2 Controls,22,C17,TG (mg/dl),seed 42,1663,97,97.27226121793727,-2.72e-01
+Table S2 Controls,23,C18,TG (mg/dl),seed 42,1664,134,134.41185111174843,-4.12e-01
+Table S2 Controls,24,C19,TG (mg/dl),seed 42,1665,124,123.85687183088218,1.43e-01
+Table S2 Controls,25,C20,TG (mg/dl),seed 42,1666,76,75.63828857680019,3.62e-01
+Table S2 Controls,26,C21,TG (mg/dl),seed 42,1667,130,129.7946410982937,2.05e-01
+Table S2 Controls,27,C22,TG (mg/dl),seed 42,1668,69,68.72747984141071,2.73e-01
+Table S2 Controls,28,C23,TG (mg/dl),seed 42,1669,121,121.30872813683936,-3.09e-01
+Table S2 Controls,29,C24,TG (mg/dl),seed 42,1670,89,88.5467470107435,4.53e-01
+Table S2 Controls,30,C25,TG (mg/dl),seed 42,1671,126,125.84807403338021,1.52e-01
+Table S2 Controls,31,C26,TG (mg/dl),seed 42,1672,125,125.10425175805878,-1.04e-01
+Table S2 Controls,32,C27,TG (mg/dl),seed 42,1673,120,120.44440500882158,-4.44e-01
+Table S2 Controls,33,C28,TG (mg/dl),seed 42,1674,119,119.2522827230296,-2.52e-01
+Table S2 Controls,34,C29,TG (mg/dl),seed 42,1675,83,82.85093543235305,1.49e-01
+Table S2 Controls,35,C30,TG (mg/dl),seed 42,1676,66,66.06894622884391,-6.89e-02
+Table S2 Controls,36,C31,TG (mg/dl),seed 42,1677,90,90.22351340738712,-2.24e-01
+Table S2 Controls,37,C32,TG (mg/dl),seed 42,1678,73,73.01433862398815,-1.43e-02
+Table S2 Controls,38,C33,TG (mg/dl),seed 42,1679,112,112.12133166768463,-1.21e-01
+Table S2 Controls,39,C34,TG (mg/dl),seed 42,1680,86,85.95747949033392,4.25e-02
+Table S2 Controls,40,C35,TG (mg/dl),seed 42,1681,133,133.17076506449362,-1.71e-01
+Table S2 Controls,41,C36,TG (mg/dl),seed 42,1682,108,108.0729058008999,-7.29e-02
+Table S2 Controls,42,C37,TG (mg/dl),seed 42,1683,122,121.68604227257707,3.14e-01
+Table S2 Controls,43,C38,TG (mg/dl),seed 42,1684,70,69.93935045563863,6.06e-02
+Table S2 Controls,44,C39,TG (mg/dl),seed 42,1685,125,124.65108617044669,3.49e-01
+Table S2 Controls,45,C40,TG (mg/dl),seed 42,1686,129,129.20678928850458,-2.07e-01
+Table S2 Controls,46,C41,TG (mg/dl),seed 42,1687,97,96.5296439114202,4.70e-01
+Table S2 Controls,47,C42,TG (mg/dl),seed 42,1688,105,105.4689703313233,-4.69e-01
+Table S2 Controls,48,C43,TG (mg/dl),seed 42,1689,117,117.36073506772466,-3.61e-01
+Table S2 Controls,49,C44,TG (mg/dl),seed 42,1690,73,73.11289704453094,-1.13e-01
+Table S2 Controls,50,C45,TG (mg/dl),seed 42,1691,98,97.69245573475818,3.08e-01
+Table S2 Controls,51,C46,TG (mg/dl),seed 42,1692,90,89.89972708292348,1.00e-01
+Table S2 Controls,52,C47,TG (mg/dl),seed 42,1693,71,70.97804941216869,2.20e-02
+Table S2 Controls,53,C48,TG (mg/dl),seed 42,1694,88,87.56508167186486,4.35e-01
+Table S2 Controls,54,C49,TG (mg/dl),seed 42,1695,65,65.11292320391202,-1.13e-01
+Table S2 Controls,55,C50,TG (mg/dl),seed 42,1696,62,61.93589302121153,6.41e-02
+Table S2 Controls,56,C51,TG (mg/dl),seed 42,1697,70,70.1374716866117,-1.37e-01
+Table S2 Controls,57,C52,TG (mg/dl),seed 42,1698,132,132.23363336918806,-2.34e-01
+Table S2 Controls,6,C01,HDL (mg/dl),seed 42,1708,64,63.58763864693489,4.12e-01
+Table S2 Controls,7,C02,HDL (mg/dl),seed 42,1709,65,64.5060327719446,4.94e-01
+Table S2 Controls,8,C03,HDL (mg/dl),seed 42,1710,50,49.560745593859444,4.39e-01
+Table S2 Controls,9,C04,HDL (mg/dl),seed 42,1711,47,46.84048881332004,1.60e-01
+Table S2 Controls,10,C05,HDL (mg/dl),seed 42,1712,68,68.4228475820532,-4.23e-01
+Table S2 Controls,11,C06,HDL (mg/dl),seed 42,1713,59,58.7940127130796,2.06e-01
+Table S2 Controls,12,C07,HDL (mg/dl),seed 42,1714,47,46.74491386516427,2.55e-01
+Table S2 Controls,13,C08,HDL (mg/dl),seed 42,1715,75,74.84598951509301,1.54e-01
+Table S2 Controls,14,C09,HDL (mg/dl),seed 42,1716,47,46.733416829891,2.67e-01
+Table S2 Controls,15,C10,HDL (mg/dl),seed 42,1717,66,65.85105686575659,1.49e-01
+Table S2 Controls,16,C11,HDL (mg/dl),seed 42,1718,75,74.5103677579024,4.90e-01
+Table S2 Controls,17,C12,HDL (mg/dl),seed 42,1719,52,52.17540312647777,-1.75e-01
+Table S2 Controls,18,C13,HDL (mg/dl),seed 42,1720,49,49.267481060615886,-2.67e-01
+Table S2 Controls,19,C14,HDL (mg/dl),seed 42,1721,49,48.641548182672864,3.58e-01
+Table S2 Controls,20,C15,HDL (mg/dl),seed 42,1722,54,54.09825442702787,-9.83e-02
+Table S2 Controls,21,C16,HDL (mg/dl),seed 42,1723,48,48.0313743303194,-3.14e-02
+Table S2 Controls,22,C17,HDL (mg/dl),seed 42,1724,66,65.76484025082397,2.35e-01
+Table S2 Controls,23,C18,HDL (mg/dl),seed 42,1725,47,46.86875394390188,1.31e-01
+Table S2 Controls,24,C19,HDL (mg/dl),seed 42,1726,60,60.28266384449369,-2.83e-01
+Table S2 Controls,25,C20,HDL (mg/dl),seed 42,1727,75,74.9009056155893,9.91e-02
+Table S2 Controls,26,C21,HDL (mg/dl),seed 42,1728,69,69.41910808518057,-4.19e-01
+Table S2 Controls,27,C22,HDL (mg/dl),seed 42,1729,63,63.45658314693033,-4.57e-01
+Table S2 Controls,28,C23,HDL (mg/dl),seed 42,1730,54,54.18760862359835,-1.88e-01
+Table S2 Controls,29,C24,HDL (mg/dl),seed 42,1731,64,63.716875088749156,2.83e-01
+Table S2 Controls,30,C25,HDL (mg/dl),seed 42,1732,61,60.81124391734955,1.89e-01
+Table S2 Controls,31,C26,HDL (mg/dl),seed 42,1733,58,57.78250151671114,2.17e-01
+Table S2 Controls,32,C27,HDL (mg/dl),seed 42,1734,49,48.921311302205986,7.87e-02
+Table S2 Controls,33,C28,HDL (mg/dl),seed 42,1735,72,71.598126457214,4.02e-01
+Table S2 Controls,34,C29,HDL (mg/dl),seed 42,1736,58,58.493539464639674,-4.94e-01
+Table S2 Controls,35,C30,HDL (mg/dl),seed 42,1737,51,50.83867535462295,1.61e-01
+Table S2 Controls,36,C31,HDL (mg/dl),seed 42,1738,56,56.03278052631869,-3.28e-02
+Table S2 Controls,37,C32,HDL (mg/dl),seed 42,1739,57,57.42389257586781,-4.24e-01
+Table S2 Controls,38,C33,HDL (mg/dl),seed 42,1740,70,69.82613686700623,1.74e-01
+Table S2 Controls,39,C34,HDL (mg/dl),seed 42,1741,67,67.00843141684206,-8.43e-03
+Table S2 Controls,40,C35,HDL (mg/dl),seed 42,1742,68,68.0791468092402,-7.91e-02
+Table S2 Controls,41,C36,HDL (mg/dl),seed 42,1743,45,45.33093793285941,-3.31e-01
+Table S2 Controls,42,C37,HDL (mg/dl),seed 42,1744,57,57.48461994539284,-4.85e-01
+Table S2 Controls,43,C38,HDL (mg/dl),seed 42,1745,59,59.44032454905971,-4.40e-01
+Table S2 Controls,44,C39,HDL (mg/dl),seed 42,1746,46,45.5757683046917,4.24e-01
+Table S2 Controls,45,C40,HDL (mg/dl),seed 42,1747,53,52.79439626235103,2.06e-01
+Table S2 Controls,46,C41,HDL (mg/dl),seed 42,1748,68,67.80869469366405,1.91e-01
+Table S2 Controls,47,C42,HDL (mg/dl),seed 42,1749,49,49.113291171869975,-1.13e-01
+Table S2 Controls,48,C43,HDL (mg/dl),seed 42,1750,61,61.059303943577746,-5.93e-02
+Table S2 Controls,49,C44,HDL (mg/dl),seed 42,1751,51,51.45605616051712,-4.56e-01
+Table S2 Controls,50,C45,HDL (mg/dl),seed 42,1752,45,45.3636232393168,-3.64e-01
+Table S2 Controls,51,C46,HDL (mg/dl),seed 42,1753,52,52.23604372798624,-2.36e-01
+Table S2 Controls,52,C47,HDL (mg/dl),seed 42,1754,74,74.2762126473016,-2.76e-01
+Table S2 Controls,53,C48,HDL (mg/dl),seed 42,1755,69,69.04611335648968,-4.61e-02
+Table S2 Controls,54,C49,HDL (mg/dl),seed 42,1756,74,73.787299329631,2.13e-01
+Table S2 Controls,55,C50,HDL (mg/dl),seed 42,1757,60,59.63562131779087,3.64e-01
+Table S2 Controls,56,C51,HDL (mg/dl),seed 42,1758,48,48.2920859603251,-2.92e-01
+Table S2 Controls,57,C52,HDL (mg/dl),seed 42,1759,61,61.43878466921079,-4.39e-01
+Table S1 Patients,7,P01,PTH (pg/ml) PHPT 6,seed 123,0,42.9,42.89407556793585,5.92e-03
+Table S1 Patients,8,P02,PTH (pg/ml) PHPT 6,seed 123,1,30.6,30.584180048511385,1.58e-02
+Table S1 Patients,9,P03,PTH (pg/ml) PHPT 6,seed 123,2,28.8,28.805543606926094,-5.54e-03
+Table S1 Patients,10,P04,PTH (pg/ml) PHPT 6,seed 123,3,38.5,38.53944307248673,-3.94e-02
+Table S1 Patients,11,P05,PTH (pg/ml) PHPT 6,seed 123,4,43.6,43.584069093566896,1.59e-02
+Table S1 Patients,12,P06,PTH (pg/ml) PHPT 6,seed 123,5,34.7,34.69319380373383,6.81e-03
+Table S1 Patients,13,P07,PTH (pg/ml) PHPT 6,seed 123,6,51.4,51.42292595153846,-2.29e-02
+Table S1 Patients,14,P08,PTH (pg/ml) PHPT 6,seed 123,7,42.5,42.5448921575459,-4.49e-02
+Table S1 Patients,15,P09,PTH (pg/ml) PHPT 6,seed 123,8,36.4,36.42795704453083,-2.80e-02
+Table S1 Patients,16,P10,PTH (pg/ml) PHPT 6,seed 123,9,33.8,33.763525545824514,3.65e-02
+Table S1 Patients,17,P11,PTH (pg/ml) PHPT 6,seed 123,10,32.3,32.29534048452608,4.66e-03
+Table S1 Patients,18,P12,PTH (pg/ml) PHPT 6,seed 123,11,43.9,43.871491221521254,2.85e-02
+Table S1 Patients,19,P13,PTH (pg/ml) PHPT 6,seed 123,12,35.2,35.15716734038873,4.28e-02
+Table S1 Patients,20,P14,PTH (pg/ml) PHPT 6,seed 123,13,23.8,23.790336898287052,9.66e-03
+Table S1 Patients,21,P15,PTH (pg/ml) PHPT 6,seed 123,14,33.9,33.94132765991294,-4.13e-02
+Table S1 Patients,22,P16,PTH (pg/ml) PHPT 6,seed 123,15,44.1,44.13986217196107,-3.99e-02
+Table S1 Patients,23,P17,PTH (pg/ml) PHPT 6,seed 123,16,27.5,27.474751913604997,2.52e-02
+Table S1 Patients,24,P18,PTH (pg/ml) PHPT 6,seed 123,17,27.3,27.263552684424777,3.64e-02
+Table S1 Patients,25,P19,PTH (pg/ml) PHPT 6,seed 123,18,37.9,37.94654121525515,-4.65e-02
+Table S1 Patients,26,P20,PTH (pg/ml) PHPT 6,seed 123,19,38,37.95482761290598,4.52e-02
+Table S1 Patients,27,P21,PTH (pg/ml) PHPT 6,seed 123,20,41,41.03202875653963,-3.20e-02
+Table S1 Patients,28,P22,PTH (pg/ml) PHPT 6,seed 123,21,47.5,47.482953822333684,1.70e-02
+Table S1 Patients,29,P23,PTH (pg/ml) PHPT 6,seed 123,22,43.7,43.733659745819054,-3.37e-02
+Table S1 Patients,30,P24,PTH (pg/ml) PHPT 6,seed 123,23,40.3,40.33070532032748,-3.07e-02
+Table S1 Patients,31,P25,PTH (pg/ml) PHPT 6,seed 123,24,43.7,43.67330147710665,2.67e-02
+Table S1 Patients,32,P26,PTH (pg/ml) PHPT 6,seed 123,25,31.7,31.688767415595347,1.12e-02
+Table S1 Patients,33,P27,PTH (pg/ml) PHPT 6,seed 123,26,32.9,32.85365966866942,4.63e-02
+Table S1 Patients,34,P28,PTH (pg/ml) PHPT 6,seed 123,27,28.8,28.84789692636867,-4.79e-02
+Table S1 Patients,35,P29,PTH (pg/ml) PHPT 6,seed 123,28,30.8,30.81142139166488,-1.14e-02
+Table S1 Patients,36,P30,PTH (pg/ml) PHPT 6,seed 123,29,40.9,40.92928371563463,-2.93e-02
+Table S1 Patients,37,P31,PTH (pg/ml) PHPT 6,seed 123,30,24.8,24.763148198352255,3.69e-02
+Table S1 Patients,38,P32,PTH (pg/ml) PHPT 6,seed 123,31,35,35.011035180385846,-1.10e-02
+Table S1 Patients,39,P33,PTH (pg/ml) PHPT 6,seed 123,32,34.9,34.92588289988932,-2.59e-02
+Table S1 Patients,40,P34,PTH (pg/ml) PHPT 6,seed 123,33,36.8,36.810552929509186,-1.06e-02
+Table S1 Patients,41,P35,PTH (pg/ml) PHPT 6,seed 123,34,34.8,34.77490870887484,2.51e-02
+Table S1 Patients,42,P36,PTH (pg/ml) PHPT 6,seed 123,35,31.4,31.36783668917396,3.22e-02
+Table S1 Patients,43,P37,PTH (pg/ml) PHPT 6,seed 123,36,34.8,34.79053920888425,9.46e-03
+Table S1 Patients,44,P38,PTH (pg/ml) PHPT 6,seed 123,37,48.8,48.80167489351405,-1.67e-03
+Table S1 Patients,45,P39,PTH (pg/ml) PHPT 6,seed 123,38,50.3,50.32480054611639,-2.48e-02
+Table S1 Patients,46,P40,PTH (pg/ml) PHPT 6,seed 123,39,37.1,37.0551002765301,4.49e-02
+Table S1 Patients,47,P41,PTH (pg/ml) PHPT 6,seed 123,40,40.7,40.71858855376334,-1.86e-02
+Table S1 Patients,48,P42,PTH (pg/ml) PHPT 6,seed 123,41,25.5,25.468551852378873,3.14e-02
+Table S1 Patients,49,P43,PTH (pg/ml) PHPT 6,seed 123,42,31.5,31.518564454609628,-1.86e-02
+Table S1 Patients,50,P44,PTH (pg/ml) PHPT 6,seed 123,43,34.4,34.44478635860895,-4.48e-02
+Table S1 Patients,51,P45,PTH (pg/ml) PHPT 6,seed 123,44,48,47.989274736500974,1.07e-02
+Table S1 Patients,52,P46,PTH (pg/ml) PHPT 6,seed 123,45,29.5,29.5136609618952,-1.37e-02
+Table S1 Patients,53,P47,PTH (pg/ml) PHPT 6,seed 123,46,36.5,36.491027927881134,8.97e-03
+Table S1 Patients,54,P48,PTH (pg/ml) PHPT 6,seed 123,47,51.6,51.566793568321145,3.32e-02
+Table S1 Patients,55,P49,PTH (pg/ml) PHPT 6,seed 123,48,37.6,37.58455357779428,1.54e-02
+Table S1 Patients,56,P50,PTH (pg/ml) PHPT 6,seed 123,49,40.4,40.38683577288903,1.32e-02
+Table S1 Patients,57,P51,PTH (pg/ml) PHPT 6,seed 123,50,25.6,25.61885997970971,-1.89e-02
+Table S1 Patients,58,P52,PTH (pg/ml) PHPT 6,seed 123,51,46.8,46.790224015205,9.78e-03
