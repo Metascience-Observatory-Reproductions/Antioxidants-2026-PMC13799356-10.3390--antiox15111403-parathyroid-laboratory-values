@@ -156,6 +156,7 @@ def marks(p):
 
 
 agree = 0
+n_marked = 0
 diffs = []
 for t1name, col in T1.items():
     g = [column(controls, col), column(patients, col + " PHPT 0"), column(patients, col + " PHPT 6")]
@@ -164,11 +165,12 @@ for t1name, col in T1.items():
     _, m6 = printed(table1[t1name]["PHPT 6"])
     m6 = m6.replace("#", "").strip()
     for lab, p, m in (("PHPT 0", p0, m0), ("PHPT 6", p6, m6)):
+        n_marked += m != ""
         if marks(p) == m:
             agree += 1
         else:
             diffs.append(f"{t1name} {lab} vs control: printed '{m or 'none'}', recomputed p = {p:.2g}")
-print(f"   {agree} of {2 * len(T1)} printed marks equal the recomputed ones")
+print(f"   {agree} of {2 * len(T1)} comparisons get the printed level, or no mark where none is printed ({n_marked} printed marks)")
 for d in diffs:
     print("     differs:", d)
 
